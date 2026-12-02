@@ -88,8 +88,8 @@ This project is released under the **MIT License**, so feel free to use, modify 
 
 ## Credits
 
-Onipat's anti anti-adblock handling uses filter data from the [Anti-Adblock Killer](https://github.com/reek/anti-adblock-killer) project. Thanks to everyone who maintains it.
-Onipat’s video downloader employs techniques such as segment stitching and HLS (m3u8) downloading, and it also utilizes the [GenDownload API](https://gendownload.com/). Thanks to Cường Nv and the J2TEAM Vietnam community.
+- Onipat's anti anti-adblock handling uses filter data from the [Anti-Adblock Killer](https://github.com/reek/anti-adblock-killer) project. Thanks to everyone who maintains it.
+- Onipat’s video downloader employs techniques such as segment stitching and HLS (m3u8) downloading, and it also utilizes the [GenDownload API](https://gendownload.com/). Thanks to Cường Nv and the J2TEAM Vietnam community.
 
 ## Author
 
