@@ -1,41 +1,127 @@
 {
-  "manifest_version": 3,
-  "name": "Onipat v3.09.3-release-2 Liquid Prism",
-  "version": "3.9.3.2",
+  "manifest_version": 2,
+  "name": "Onipat v3.09.4 Mega Horizon",
+  "version": "3.9.4",
   "description": "__MSG_appDescription__",
-  "permissions": ["activeTab", "scripting", "downloads"],
-  "host_permissions": ["<all_urls>"],
-  "background": {
-    "scripts": ["background.js"]
-  },
-  "action": {
-    "default_popup": "popup.html"
-  },
-  "commands": {
-    "_execute_action": {
-      "suggested_key": {
-        "default": "Alt+F",
-        "mac": "Alt+F"
-      }
-    }
-  },
-  "icons": {
-    "16": "icon16.png",
-    "48": "icon48.png",
-    "128": "icon128.png"
-  },
-  "content_security_policy": {
-    "extension_pages": "script-src 'self'; object-src 'self'"
-  },
-  "default_locale": "en",
   "browser_specific_settings": {
     "gecko": {
       "id": "onipat@phucpower.vn",
-      "strict_min_version": "109.0",
+      "strict_min_version": "128.0",
       "data_collection_permissions": {
-         "required": ["locationInfo"],
-         "optional": ["technicalAndInteraction"]
+        "required": [
+          "none"
+        ]
       }
+    }
+  },
+  "permissions": [
+    "<all_urls>",
+    "alarms",
+    "clipboardWrite",
+    "contextMenus",
+    "downloads",
+    "idle",
+    "privacy",
+    "storage",
+    "tabs",
+    "webRequest",
+    "webRequestBlocking"
+  ],
+  "background": {
+    "scripts": [
+      "defaults.js",
+      "i18n.js",
+      "clean.js",
+      "mux.js",
+      "aakdata.js",
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "aak.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "sniff.js",
+        "main.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "defaults.js",
+        "i18n.js",
+        "clean.js",
+        "content.js",
+        "media.js",
+        "page.js",
+        "readex.js",
+        "devtool.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    "stub.js",
+    "main.js",
+    "blank.html",
+    "empty.txt",
+    "1x1.gif",
+    "facade.html",
+    "facade.js",
+    "reload.html",
+    "reload.js"
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "browser_action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_icon": "icon.svg"
+  },
+  "default_locale": "en",
+  "commands": {
+    "open-scanner": {
+      "suggested_key": {
+        "default": "Alt+F"
+      },
+      "description": "__MSG_cmdScan__"
+    },
+    "open-reader": {
+      "suggested_key": {
+        "default": "Alt+R"
+      },
+      "description": "__MSG_cmdReader__"
+    },
+    "toggle-devtool": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "__MSG_cmdDev__"
     }
   }
 }

@@ -1,9 +1,9 @@
 {
   "appDescription": {
-    "message": "Hút mọi tấm ảnh, khám phá mọi nơi. Đây là Onipat."
+    "message": "Xóa bỏ rào cản, tiếp cận chân trời mới. Đây là Onipat!"
   },
   "pageTitle": {
-    "message": "Ảnh trên trang"
+    "message": "Media trên trang"
   },
   "refreshButton": {
     "message": "Quét lại"
@@ -15,12 +15,1231 @@
     "message": "Không tìm thấy tab hiện tại."
   },
   "noImages": {
-    "message": "Không tìm thấy ảnh trên trang."
+    "message": "Không tìm thấy media trên trang."
   },
   "scanError": {
-    "message": "Lỗi khi quét ảnh."
+    "message": "Lỗi khi quét"
   },
   "downloadAllButton": {
     "message": "Tải tất cả"
+  },
+  "pinButton": {
+    "message": "Ghim"
+  },
+  "unpinButton": {
+    "message": "Đóng"
+  },
+  "tabImage": {
+    "message": "Ảnh"
+  },
+  "tabVideo": {
+    "message": "Video"
+  },
+  "tabAudio": {
+    "message": "Âm thanh"
+  },
+  "tabModel": {
+    "message": "3D"
+  },
+  "downloadOne": {
+    "message": "Tải"
+  },
+  "copyLink": {
+    "message": "Sao chép"
+  },
+  "cmdScan": {
+    "message": "Mở trình quét media Onipat"
+  },
+  "menuScan": {
+    "message": "Quét media của trang (Onipat)"
+  },
+  "menuDownload": {
+    "message": "Tải bằng Onipat"
+  },
+  "saved": {
+    "message": "Đã lưu"
+  },
+  "boostFail": {
+    "message": "Không boost được: nguồn âm thanh chặn WebAudio (CORS). Tải lại trang để nghe bình thường"
+  },
+  "dlDone": {
+    "message": "Đã tải xong: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dlError": {
+    "message": "Lỗi tải: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dlCanceled": {
+    "message": "Đã huỷ"
+  },
+  "dlMuxing": {
+    "message": "Đang ghép video + âm thanh..."
+  },
+  "dlSaving": {
+    "message": "Đang lưu file..."
+  },
+  "noSourceLink": {
+    "message": "Không lấy được liên kết gốc (nguồn dạng blob/MSE)"
+  },
+  "starting": {
+    "message": "Đang bắt đầu..."
+  },
+  "errorGeneric": {
+    "message": "Lỗi: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "linkCopied": {
+    "message": "Đã sao chép liên kết"
+  },
+  "noLinkToCopy": {
+    "message": "Không có liên kết gốc để sao chép"
+  },
+  "copyFailed": {
+    "message": "Không sao chép được"
+  },
+  "speedReset": {
+    "message": "Đặt lại tốc độ về 1×"
+  },
+  "keepPitch": {
+    "message": "Giữ cao độ (preservesPitch)"
+  },
+  "boostMax": {
+    "message": "Boost tối đa 200%"
+  },
+  "withAudio": {
+    "message": "Kèm âm thanh"
+  },
+  "dlTabVideo": {
+    "message": "Video"
+  },
+  "dlTabAudio": {
+    "message": "Âm thanh"
+  },
+  "dlTabSubs": {
+    "message": "Phụ đề"
+  },
+  "findingStreams": {
+    "message": "Đang tìm luồng..."
+  },
+  "noSubs": {
+    "message": "Không tìm thấy phụ đề"
+  },
+  "noStreamsMenu": {
+    "message": "Chưa bắt được luồng. Hãy phát vài giây rồi mở lại menu"
+  },
+  "noStreamsScan": {
+    "message": "Chưa bắt được luồng. Hãy phát vài giây rồi thử lại"
+  },
+  "barDownload": {
+    "message": "Tải về"
+  },
+  "barSpeed": {
+    "message": "Tốc độ phát"
+  },
+  "barVolume": {
+    "message": "Âm lượng"
+  },
+  "barLoop": {
+    "message": "Lặp lại"
+  },
+  "barLights": {
+    "message": "Tắt đèn"
+  },
+  "barEnd": {
+    "message": "Đi tới cuối video"
+  },
+  "noEnd": {
+    "message": "Livestream: không có điểm cuối"
+  },
+  "barShot": {
+    "message": "Chụp khung hình hiện tại"
+  },
+  "noFrame": {
+    "message": "Video chưa có khung hình"
+  },
+  "shotBlocked": {
+    "message": "Không chụp được: video chặn truy cập khung hình"
+  },
+  "shotBlockedDrm": {
+    "message": "Không chụp được: video chặn truy cập khung hình (CORS/DRM)"
+  },
+  "shotDone": {
+    "message": "Đã chụp khung hình"
+  },
+  "barPip": {
+    "message": "Hình trong hình (PiP)"
+  },
+  "pipFail": {
+    "message": "Không bật được PiP cho video này"
+  },
+  "pipUnsupported": {
+    "message": "Firefox chưa hỗ trợ PiP qua API: dùng Ctrl+Shift+] hoặc nút PiP của Firefox trên video"
+  },
+  "barCopyLink": {
+    "message": "Sao chép liên kết"
+  },
+  "linkSource": {
+    "message": "Link nguồn"
+  },
+  "linkSourceNote": {
+    "message": "file / stream gốc"
+  },
+  "linkPage": {
+    "message": "Link trang"
+  },
+  "linkPageNote": {
+    "message": "trang chứa nguồn"
+  },
+  "barHide": {
+    "message": "Ẩn thanh này (tạm thời)"
+  },
+  "glbCaught": {
+    "message": "Model GLB (đã bắt từ trang)"
+  },
+  "errNotJson": {
+    "message": "HTTP $P1$ (phản hồi không phải JSON)",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApiNoFormat": {
+    "message": "API không trả định dạng nào"
+  },
+  "errInterrupted": {
+    "message": "tải bị gián đoạn"
+  },
+  "errHlsDrm": {
+    "message": "HLS dùng DRM ($P1$), không hỗ trợ",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errKeyFetch": {
+    "message": "Không lấy được khoá giải mã (HTTP $P1$)",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errKeyBad": {
+    "message": "Khoá giải mã không hợp lệ"
+  },
+  "errM3u8NoVideo": {
+    "message": "m3u8 không có luồng video"
+  },
+  "errM3u8Empty": {
+    "message": "m3u8 trống"
+  },
+  "errNoAudioTrack": {
+    "message": "Video không có track audio"
+  },
+  "errNoExtract": {
+    "message": "Định dạng này chưa hỗ trợ trích audio"
+  },
+  "errSubEmpty": {
+    "message": "Phụ đề rỗng (trang có thể yêu cầu token)"
+  },
+  "errTooBig": {
+    "message": "quá lớn"
+  },
+  "fmtOriginal": {
+    "message": "Gốc"
+  },
+  "fmtNoAudio": {
+    "message": "không tiếng"
+  },
+  "fmtMerge": {
+    "message": "ghép"
+  },
+  "fmtM3u8": {
+    "message": "luồng m3u8"
+  },
+  "fmtAudioFromVideo": {
+    "message": "Âm thanh từ video"
+  },
+  "fmtExtractFrom": {
+    "message": "trích từ $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuCopyClean": {
+    "message": "Sao chép liên kết đích (đã làm sạch)"
+  },
+  "menuKeep": {
+    "message": "Không discard tab này"
+  },
+  "menuDsThis": {
+    "message": "Discard tab này (Onipat)"
+  },
+  "menuDsOthers": {
+    "message": "Discard các tab khác trong cửa sổ"
+  },
+  "menuDsRight": {
+    "message": "Discard các tab bên phải"
+  },
+  "menuDsLeft": {
+    "message": "Discard các tab bên trái"
+  },
+  "menuDsOwins": {
+    "message": "Discard tab ở cửa sổ khác"
+  },
+  "menuKeepSession": {
+    "message": "Trong phiên này"
+  },
+  "menuKeepDomain": {
+    "message": "Thêm domain của tab này vào loại trừ"
+  },
+  "menuKeepAllow": {
+    "message": "Cho phép discard lại tab này"
+  },
+  "menuCopyTab": {
+    "message": "Sao chép liên kết của tab này"
+  },
+  "toastKeepSession": {
+    "message": "Tab này sẽ không bị discard trong phiên này"
+  },
+  "toastKeepAllow": {
+    "message": "Đã cho phép discard lại tab này"
+  },
+  "toastKeepDomain": {
+    "message": "Đã thêm $P1$ vào danh sách không discard",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastCopyClean": {
+    "message": "Đã sao chép liên kết đích (đã làm sạch)"
+  },
+  "toastTabCopied": {
+    "message": "Đã sao chép liên kết của tab"
+  },
+  "scanBlocked": {
+    "message": "trang này không cho phép quét"
+  },
+  "reloadTitle": {
+    "message": "Đang tải lại…"
+  },
+  "reloadHeading": {
+    "message": "Đang giải phóng bộ nhớ"
+  },
+  "reloadIn1": {
+    "message": "Tải lại sau"
+  },
+  "reloadIn2": {
+    "message": "giây"
+  },
+  "reloadNow": {
+    "message": "Tải ngay"
+  },
+  "o_tab_general": {
+    "message": "Chung"
+  },
+  "o_tab_media": {
+    "message": "Tải xuống & media"
+  },
+  "o_tab_block": {
+    "message": "Chặn & dọn dẹp"
+  },
+  "o_tab_copy": {
+    "message": "Chuột phải & sao chép"
+  },
+  "o_tab_privacy": {
+    "message": "Riêng tư & liên kết"
+  },
+  "o_tab_gpu": {
+    "message": "CPU & GPU"
+  },
+  "o_tab_ram": {
+    "message": "RAM & bộ nhớ"
+  },
+  "o_tab_site": {
+    "message": "Trang đặc thù"
+  },
+  "o_h3_general_1": {
+    "message": "Tiện ích"
+  },
+  "o_h3_general_2": {
+    "message": "Loại trừ"
+  },
+  "o_h3_block_1": {
+    "message": "Quảng cáo và tracker"
+  },
+  "o_h3_block_2": {
+    "message": "gstatic và font web"
+  },
+  "o_h3_block_3": {
+    "message": "Dọn mã trang"
+  },
+  "o_h3_copy_1": {
+    "message": "Mở khoá vùng bị chặn"
+  },
+  "o_h3_copy_2": {
+    "message": "Phạm vi"
+  },
+  "o_note_copy": {
+    "message": "Mặc định tắt vì có thể làm hỏng web có menu hoặc phím tắt riêng (vd Google Docs). Nên dùng kèm danh sách web áp dụng."
+  },
+  "o_h3_privacy_1": {
+    "message": "Referer"
+  },
+  "o_h3_privacy_2": {
+    "message": "Chống theo dõi"
+  },
+  "o_h3_privacy_3": {
+    "message": "URL và redirect"
+  },
+  "o_h3_gpu_1": {
+    "message": "Canvas và WebGL"
+  },
+  "o_h3_gpu_2": {
+    "message": "Khung hình và hiệu ứng"
+  },
+  "o_h3_ram_1": {
+    "message": "Tab"
+  },
+  "o_h3_ram_2": {
+    "message": "Cài đặt discard"
+  },
+  "o_h3_ram_3": {
+    "message": "Điều kiện không discard"
+  },
+  "o_h3_ram_4": {
+    "message": "Ngoại lệ và mở rộng"
+  },
+  "o_h3_ram_5": {
+    "message": "Tab khác"
+  },
+  "o_h3_ram_6": {
+    "message": "Trang web"
+  },
+  "o_h3_ram_7": {
+    "message": "Phần tử ẩn, ảnh và video"
+  },
+  "o_h3_site_1": {
+    "message": "YouTube"
+  },
+  "o_h3_site_2": {
+    "message": "Âm thanh"
+  },
+  "o_h3_site_3": {
+    "message": "Web chat AI"
+  },
+  "o_h3_media_1": {
+    "message": "Thanh công cụ trên media"
+  },
+  "o_h3_media_2": {
+    "message": "Tải về"
+  },
+  "o_h3_media_3": {
+    "message": "Trình quét media"
+  },
+  "o_note_media": {
+    "message": "Khi trang không có luồng tải được (vd YouTube), Onipat gửi link trang tới <b>gendownload.com</b> để lấy link tải."
+  },
+  "o_note_media2": {
+    "message": "<b>Alt+F</b> hoặc chuột phải trang, chọn \"Quét media của trang (Onipat)\" để liệt kê và tải ảnh, video, âm thanh, model 3D. Chuột phải lên media hoặc liên kết, chọn \"Tải bằng Onipat\" để tải nhanh."
+  },
+  "o_on_t": {
+    "message": "Bật tiện ích"
+  },
+  "o_exclude_t": {
+    "message": "Web loại trừ"
+  },
+  "o_exclude_d": {
+    "message": "mọi tính năng không áp dụng cho các domain này; mỗi domain 1 dòng"
+  },
+  "o_blockAds_t": {
+    "message": "Chặn quảng cáo"
+  },
+  "o_blockAds_d": {
+    "message": "thay bằng stub thành công (không để lộ là bị chặn); bỏ qua YouTube"
+  },
+  "o_blockTrackers_t": {
+    "message": "Chặn tracker/analytics mở rộng"
+  },
+  "o_blockAntiAB_t": {
+    "message": "Chặn script dò adblock"
+  },
+  "o_blockAntiAB_d": {
+    "message": "chặn script dò adblock (FuckAdBlock, BlockAdBlock, PageFair...) và mô phỏng Anti-Adblock Killer theo từng web"
+  },
+  "o_aak_t": {
+    "message": "Filter AakList cho adblock"
+  },
+  "o_aak_d": {
+    "message": "đăng ký vào uBlock Origin/AdGuard/ABP để bổ trợ chặn theo mạng"
+  },
+  "o_stubTrackers_t": {
+    "message": "Thay tracker/pixel bằng stub nhẹ"
+  },
+  "o_stubTrackers_d": {
+    "message": "GA, FB Pixel, Hotjar, Clarity, TikTok..."
+  },
+  "o_stubGTM_t": {
+    "message": "Thay cả Google Tag Manager"
+  },
+  "o_stubGTM_d": {
+    "message": "có thể làm hỏng vài web"
+  },
+  "o_blockGoogleExtras_t": {
+    "message": "Chặn dịch vụ phụ của Google"
+  },
+  "o_blockGoogleExtras_d": {
+    "message": "iframe thanh tài khoản, feedback, log/telemetry; thanh tài khoản có thể biến mất"
+  },
+  "o_blockGstatic_t": {
+    "message": "Chặn gstatic theo ngữ cảnh"
+  },
+  "o_blockGstatic_d": {
+    "message": "chặn gstatic trên mọi web (kể cả YouTube) trừ các web được cho phép bên dưới"
+  },
+  "o_gstaticCtx_t": {
+    "message": "Web được cho phép dùng gstatic thoải mái"
+  },
+  "o_gstaticCtx_d": {
+    "message": "mỗi domain 1 dòng; google.com luôn được cho phép"
+  },
+  "o_gstaticKeep_t": {
+    "message": "Đường dẫn gstatic luôn cho qua"
+  },
+  "o_gstaticKeep_d": {
+    "message": "mỗi mục 1 chuỗi, cách nhau khoảng trắng (recaptcha, youtube...)"
+  },
+  "o_blockFonts_t": {
+    "message": "Chặn tải font web (trừ font icon)"
+  },
+  "o_blockFonts_d": {
+    "message": "dùng font hệ thống để giảm RAM/CPU; tự bỏ qua web tài liệu (Google Docs, Microsoft 365, Canva, Figma, Notion...)"
+  },
+  "o_fontKeep_t": {
+    "message": "Web luôn tải font (thêm vào danh sách có sẵn)"
+  },
+  "o_fontKeep_d": {
+    "message": "mỗi domain 1 dòng; các web này luôn được tải font"
+  },
+  "o_tidy_t": {
+    "message": "Bỏ thẻ thừa trong trang"
+  },
+  "o_tidy_d": {
+    "message": "bỏ JSON-LD, meta og/twitter và các link preconnect/prefetch không cần thiết"
+  },
+  "o_tidyScripts_t": {
+    "message": "Xoá chữ của script inline lớn đã chạy xong"
+  },
+  "o_tidyScripts_d": {
+    "message": "xoá nội dung script inline từ 2KB trở lên sau khi đã chạy; có thể làm hỏng một số web"
+  },
+  "o_cssPrune_t": {
+    "message": "Dọn CSS không dùng khỏi bộ nhớ (thử nghiệm)"
+  },
+  "o_cssPrune_d": {
+    "message": "xoá rule CSS không khớp phần tử nào sau khi trang tải xong, tự hoàn lại khi cần. Hiệu quả chủ yếu ở trang có hàng nghìn rule"
+  },
+  "o_cssVarPrune_t": {
+    "message": "Xoá biến CSS (custom property) không ai dùng (thử nghiệm)"
+  },
+  "o_cssVarPrune_d": {
+    "message": "xoá biến CSS không được tham chiếu ở đâu, tự hoàn lại khi trang đọc hoặc dùng biến"
+  },
+  "o_noSW_t": {
+    "message": "Chặn đăng ký Service Worker"
+  },
+  "o_noSW_d": {
+    "message": "giảm tiến trình nền và cache; mất offline/push của PWA. Worker đã đăng ký trước đó vẫn còn"
+  },
+  "o_unRight_t": {
+    "message": "Cho phép chuột phải ở vùng bị chặn"
+  },
+  "o_unRight_d": {
+    "message": "chặn script cấm chuột phải; menu riêng của trang sẽ không hiện, menu Firefox hiện bình thường"
+  },
+  "o_unSelect_t": {
+    "message": "Cho phép chọn chữ và sao chép"
+  },
+  "o_unSelect_d": {
+    "message": "ép cho phép chọn chữ; chặn sự kiện selectstart/copy/cut/dragstart của trang"
+  },
+  "o_unKeys_t": {
+    "message": "Cho phép phím tắt bị chặn"
+  },
+  "o_unKeys_d": {
+    "message": "Ctrl+C/X/A/U/S/P, F12, Ctrl+Shift+I/J/C; không áp dụng khi đang gõ trong ô nhập liệu"
+  },
+  "o_unOnly_t": {
+    "message": "Chỉ áp dụng cho các web sau"
+  },
+  "o_unOnly_d": {
+    "message": "để trống = mọi web (trừ danh sách loại trừ); mỗi domain 1 dòng"
+  },
+  "o_referer_t": {
+    "message": "Chặn Referer"
+  },
+  "o_referer_d": {
+    "message": "\"Thông minh\": khác site thì không gửi, tài nguyên chỉ gửi origin; document.referrer cũng bị ẩn"
+  },
+  "o_referKeep_t": {
+    "message": "Domain giữ nguyên Referer"
+  },
+  "o_referKeep_d": {
+    "message": "web chống hotlink/embed cần Referer (vd youtube.com, pximg.net)"
+  },
+  "o_webrtc_t": {
+    "message": "WebRTC chống lộ IP"
+  },
+  "o_webrtc_d": {
+    "message": "\"Ẩn IP nội bộ\" vẫn gọi video được; \"Tắt hẳn\" chặn mọi WebRTC"
+  },
+  "o_canvasNoise_t": {
+    "message": "Nhiễu canvas fingerprint"
+  },
+  "o_canvasNoise_d": {
+    "message": "nhiễu rất nhẹ khi đọc lại canvas nhỏ có vẽ chữ"
+  },
+  "o_fontSpoof_t": {
+    "message": "Giả danh sách font đã cài"
+  },
+  "o_fontSpoof_d": {
+    "message": "script chỉ thấy font trong danh sách bên dưới và font web của trang"
+  },
+  "o_fontAllow_t": {
+    "message": "Font được phép (cách nhau dấu phẩy)"
+  },
+  "o_fontAllow_d": {
+    "message": "font cài thêm không có trong danh sách sẽ bị ẩn"
+  },
+  "o_hideDR_t": {
+    "message": "Giấu dấu vết Dark Reader khỏi script của trang"
+  },
+  "o_hideDR_d": {
+    "message": "ẩn meta/style/thuộc tính data-darkreader và biến --darkreader khỏi script của trang"
+  },
+  "o_cleanUrl_t": {
+    "message": "Xoá tham số theo dõi khỏi URL"
+  },
+  "o_cleanUrl_d": {
+    "message": "utm_*, fbclid, gclid, igshid, si (YouTube), ref_src, spm, /ref= của Amazon..."
+  },
+  "o_cleanExtra_t": {
+    "message": "Tham số muốn xoá thêm"
+  },
+  "o_cleanExtra_d": {
+    "message": "tên tham số, cách nhau khoảng trắng hoặc dấu phẩy"
+  },
+  "o_skipRedirect_t": {
+    "message": "Bỏ qua trang redirect trung gian"
+  },
+  "o_skipRedirect_d": {
+    "message": "Google, Facebook, YouTube, Reddit, Steam, LinkedIn, Bing, DuckDuckGo..."
+  },
+  "o_skipRedirectGeneric_t": {
+    "message": "Bỏ qua redirect theo mẫu chung"
+  },
+  "o_skipRedirectGeneric_d": {
+    "message": "đường dẫn kiểu /out, /redirect, /away?url=... sang domain khác"
+  },
+  "o_skipInterstitial_t": {
+    "message": "Tăng tốc trang trung gian không lộ URL đích"
+  },
+  "o_skipInterstitial_d": {
+    "message": "trang trung gian kiểu /goto, /out, /away: tự lấy URL đích và chuyển ngay"
+  },
+  "o_hideCanvas_t": {
+    "message": "Bỏ vẽ canvas ẩn"
+  },
+  "o_hideCanvas_d": {
+    "message": "display:none, opacity 0, kích thước 0"
+  },
+  "o_offscreen_t": {
+    "message": "Bỏ vẽ cả canvas ngoài khung nhìn"
+  },
+  "o_offscreen_d": {
+    "message": "tiết kiệm hơn, nhưng có thể trắng tạm khi cuộn tới"
+  },
+  "o_glLow_t": {
+    "message": "WebGL tiết kiệm điện"
+  },
+  "o_glLow_d": {
+    "message": "tắt antialias + low-power GPU"
+  },
+  "o_dpr_t": {
+    "message": "Giới hạn devicePixelRatio"
+  },
+  "o_dpr_d": {
+    "message": "giảm số pixel canvas"
+  },
+  "o_textCache_t": {
+    "message": "Cache measureText"
+  },
+  "o_textCache_d": {
+    "message": "giảm tính toán lại ở web tự layout chữ trên canvas; tự xoá cache khi font tải xong"
+  },
+  "o_opaqueHosts_t": {
+    "message": "Canvas nền đặc (alpha:false) cho các domain"
+  },
+  "o_opaqueHosts_d": {
+    "message": "vẽ chữ nhanh hơn nhưng nền trong suốt thành đen; chỉ dùng cho web tự tô nền, vd docs.google.com"
+  },
+  "o_fps_t": {
+    "message": "Giới hạn FPS animation (rAF)"
+  },
+  "o_idleFps_t": {
+    "message": "FPS khi rảnh hoặc mất focus"
+  },
+  "o_idleFps_d": {
+    "message": "hạ FPS sau 3 giây không thao tác hoặc khi mất focus; bỏ qua khi đang phát video và trên YouTube"
+  },
+  "o_noAnim_t": {
+    "message": "Tắt animation/transition CSS"
+  },
+  "o_lightFx_t": {
+    "message": "Giảm hiệu ứng GPU"
+  },
+  "o_lightFx_d": {
+    "message": "tắt backdrop-filter và will-change (bớt layer, bớt RAM/GPU)"
+  },
+  "o_passive_t": {
+    "message": "Listener cuộn/chạm mặc định passive"
+  },
+  "o_passive_d": {
+    "message": "cuộn mượt hơn; có thể hỏng bản đồ, zoom, carousel dùng preventDefault"
+  },
+  "o_cvAuto_t": {
+    "message": "content-visibility cho article/listitem"
+  },
+  "o_cvAuto_d": {
+    "message": "mạnh: có thể cắt menu thả xuống trong thẻ"
+  },
+  "o_discardMin_t": {
+    "message": "Discard tab nền sau (phút)"
+  },
+  "o_discardMin_d": {
+    "message": "0 = tắt; bỏ qua tab ghim/đang phát nhạc"
+  },
+  "o_dsMinTabs_t": {
+    "message": "Chỉ discard khi số tab nền vượt quá"
+  },
+  "o_dsMinTabs_d": {
+    "message": "0 = luôn discard khi tab quá thời hạn ở mục trên"
+  },
+  "o_dsMaxCheck_t": {
+    "message": "Số tab tối đa xét mỗi lần quét"
+  },
+  "o_dsMaxCheck_d": {
+    "message": "quét mỗi phút, ưu tiên tab cũ nhất; 0 = không giới hạn"
+  },
+  "o_dsJobs_t": {
+    "message": "Số tác vụ discard đồng thời"
+  },
+  "o_dsJobs_d": {
+    "message": "discard theo lô để tránh giật máy"
+  },
+  "o_dsOnly_t": {
+    "message": "Chỉ discard các domain sau"
+  },
+  "o_dsOnlyList_t": {
+    "message": "Danh sách domain"
+  },
+  "o_dsOnlyList_d": {
+    "message": "mỗi domain 1 dòng (gồm subdomain), hoặc regex dạng /mẫu/ so với URL"
+  },
+  "o_dsPinned_t": {
+    "message": "Discard cả tab đã ghim"
+  },
+  "o_dsPinned_d": {
+    "message": "áp dụng cho discard tự động và menu chuột phải"
+  },
+  "o_dsStartup_t": {
+    "message": "Discard mọi tab chưa ghim khi mở trình duyệt"
+  },
+  "o_dsStartupPinned_t": {
+    "message": "Discard cả tab ghim khi mở trình duyệt"
+  },
+  "o_dsIdleOnly_t": {
+    "message": "Chỉ discard khi máy ở trạng thái rảnh (idle)"
+  },
+  "o_dsIdleMin_t": {
+    "message": "Thời gian không thao tác để coi là rảnh (phút)"
+  },
+  "o_dsIdleMin_d": {
+    "message": "tối thiểu 15 giây"
+  },
+  "o_dsKeepAudible_t": {
+    "message": "Không discard tab đang phát âm thanh"
+  },
+  "o_dsKeepPaused_t": {
+    "message": "Không discard tab có trình phát media đang tạm dừng"
+  },
+  "o_dsKeepPaused_d": {
+    "message": "video/âm thanh đã phát dở rồi dừng"
+  },
+  "o_dsKeepForm_t": {
+    "message": "Không discard tab có form đã nhập chưa gửi"
+  },
+  "o_dsKeepForm_d": {
+    "message": "ô nhập liệu, textarea, soạn thảo đã thay đổi so với ban đầu"
+  },
+  "o_dsKeepNotif_t": {
+    "message": "Không discard tab có thể hiện thông báo"
+  },
+  "o_dsKeepNotif_d": {
+    "message": "web đã được cấp quyền thông báo"
+  },
+  "o_dsKeepOffline_t": {
+    "message": "Không discard khi mất kết nối mạng"
+  },
+  "o_dsExcept_t": {
+    "message": "Tab khớp domain/regex sau sẽ không bị discard"
+  },
+  "o_dsExcept_d": {
+    "message": "mỗi domain 1 dòng, hoặc regex dạng /mẫu/ so với URL"
+  },
+  "o_dsNow_t": {
+    "message": "Discard ngay các hostname này khi tab không còn hoạt động"
+  },
+  "o_dsNow_d": {
+    "message": "mỗi hostname 1 dòng; vẫn tuân theo các điều kiện ở trên"
+  },
+  "o_dsMenuTab_t": {
+    "message": "Hiện mục discard trong menu chuột phải của tab"
+  },
+  "o_dsMenuTab_d": {
+    "message": "discard tab này, tab khác, bên phải, bên trái, cửa sổ khác; sao chép liên kết tab"
+  },
+  "o_dsZzz_t": {
+    "message": "Đổi tiêu đề tab đã discard thành \"Zzz tiêu đề\""
+  },
+  "o_dsZzz_d": {
+    "message": "để nhận ra tab nào đã discard; khi mở lại tab, tiêu đề trở về như cũ"
+  },
+  "o_mediaDiscardMin_t": {
+    "message": "Khi có tab đang phát âm thanh: discard tab nền sau (phút)"
+  },
+  "o_mediaDiscardMin_d": {
+    "message": "0 = tắt; giải phóng CPU/RAM cho tab đang phát; bỏ qua tab ghim"
+  },
+  "o_superReload_t": {
+    "message": "Super reload"
+  },
+  "o_superReload_d": {
+    "message": "Khi tải lại trang, chuyển tạm sang trang trống của ext để giải phóng bộ nhớ, rồi tải lại đúng URL và khôi phục vị trí cuộn. Bỏ qua trang mở dưới 8 giây; dữ liệu form không được giữ."
+  },
+  "o_superReloadDelay_t": {
+    "message": "Super reload: thời gian chờ (giây)"
+  },
+  "o_superReloadDelay_d": {
+    "message": "từ 1 đến 30"
+  },
+  "o_recycle_t": {
+    "message": "Tái chế trang sau N lần đổi route SPA"
+  },
+  "o_recycle_d": {
+    "message": "0 = tắt; tải lại trang thật sau N lần đổi route để giải phóng bộ nhớ. Bỏ qua khi đang phát media hoặc nhập liệu, và trên YouTube"
+  },
+  "o_bgTimers_t": {
+    "message": "Giãn setInterval khi tab ẩn (ms)"
+  },
+  "o_bgTimers_d": {
+    "message": "kéo dài các interval ngắn hơn mức này khi tab ẩn; bỏ qua khi đang phát media hoặc gọi video"
+  },
+  "o_minTimer_t": {
+    "message": "Kẹp setInterval < 16ms lên 16ms"
+  },
+  "o_minTimer_d": {
+    "message": "chặn vòng poll quá dày"
+  },
+  "o_muteConsole_t": {
+    "message": "Tắt console.log của trang"
+  },
+  "o_muteConsole_d": {
+    "message": "giảm CPU/RAM khi web ghi log nhiều; vẫn giữ warn/error. Không nên bật khi cần debug"
+  },
+  "o_skipHidden_t": {
+    "message": "Không xử lý phần tử không hiển thị"
+  },
+  "o_skipHidden_d": {
+    "message": "hoãn tải ảnh/video đang ẩn (display:none) đến khi hiện ra; không áp dụng cho audio"
+  },
+  "o_skipHiddenFrames_t": {
+    "message": "Áp dụng cả iframe ẩn"
+  },
+  "o_skipHiddenFrames_d": {
+    "message": "iframe đang ẩn giữ ở about:blank đến khi hiện; có thể làm hỏng iframe đăng nhập/thanh toán"
+  },
+  "o_lazy_t": {
+    "message": "Lazy-load ảnh/iframe + decode async"
+  },
+  "o_imgWidth_t": {
+    "message": "Ảnh cố định theo chiều rộng (px)"
+  },
+  "o_imgWidth_d": {
+    "message": "chọn 1 bản srcset gần nhất, 0 = tắt"
+  },
+  "o_pauseVideo_t": {
+    "message": "Tạm dừng video nền ngoài khung nhìn"
+  },
+  "o_pauseVideo_d": {
+    "message": "chỉ video muted + loop/autoplay"
+  },
+  "o_ytH264_t": {
+    "message": "Ép H.264 (chặn VP9/AV1)"
+  },
+  "o_ytH264_d": {
+    "message": "tối đa 1080p, dùng giải mã phần cứng"
+  },
+  "o_ytFacade_t": {
+    "message": "Embed YouTube chưa phát: thay bằng thumbnail"
+  },
+  "o_ytFacade_d": {
+    "message": "iframe YouTube chưa phát chỉ hiện ảnh bìa, bấm vào mới tải trình phát; web điều khiển trình phát bằng API có thể lỗi"
+  },
+  "o_ytAdaptive_t": {
+    "message": "YouTube tự hạ chất lượng khi rớt khung hình"
+  },
+  "o_ytAdaptive_d": {
+    "message": "hạ một bậc chất lượng khi rớt trên 15% khung hình trong 6 giây (không dưới 480p)"
+  },
+  "o_ytNoAmbient_t": {
+    "message": "Tắt Ambient mode (Cinematic)"
+  },
+  "o_ytNoAmbient_d": {
+    "message": "ẩn hiệu ứng ánh sáng quanh video, vốn tốn CPU/GPU/RAM liên tục"
+  },
+  "o_ytNonstop_t": {
+    "message": "YouTube nonstop"
+  },
+  "o_ytNonstop_d": {
+    "message": "tự bấm \"Tiếp tục xem?\" và ngăn YouTube tạm dừng khi không thao tác (cả YouTube Music)"
+  },
+  "o_ytCapFix_t": {
+    "message": "Tự reset phụ đề khi bị phình/lag"
+  },
+  "o_ytCapFix_d": {
+    "message": "tắt rồi bật lại phụ đề khi DOM phụ đề quá lớn, và làm nhẹ CSS phụ đề"
+  },
+  "o_ytCapNodes_t": {
+    "message": "Ngưỡng số node phụ đề"
+  },
+  "o_ytCapNodes_d": {
+    "message": "mặc định 150; giảm nếu vẫn lag"
+  },
+  "o_ytCapEvery_t": {
+    "message": "Reset định kỳ (phút)"
+  },
+  "o_ytCapEvery_d": {
+    "message": "0 = chỉ reset khi vượt ngưỡng"
+  },
+  "o_audioBuf_t": {
+    "message": "Bộ đệm âm thanh lớn hơn (Web Audio)"
+  },
+  "o_audioBuf_d": {
+    "message": "tăng bộ đệm Web Audio để giảm rè/giật, đổi lại độ trễ cao hơn (không phù hợp game, DAW)"
+  },
+  "o_chatOpt_t": {
+    "message": "content-visibility cho tin nhắn cũ"
+  },
+  "o_chatOpt_d": {
+    "message": "giảm giật ô nhập liệu khi chat dài"
+  },
+  "o_wsBatch_t": {
+    "message": "Gộp message WebSocket (ms)"
+  },
+  "o_wsBatch_d": {
+    "message": "giảm số lần render khi stream; 0 = tắt"
+  },
+  "o_mediaBar_t": {
+    "message": "Hiện thanh công cụ khi rê chuột lên media"
+  },
+  "o_mediaBar_d": {
+    "message": "Ảnh: tải, sao chép liên kết. Video/âm thanh: tải (chọn chất lượng, phụ đề), tốc độ, âm lượng (tối đa 200%), lặp, PiP, sao chép liên kết. Model 3D: tải GLB. Nút X ẩn tạm thanh."
+  },
+  "o_mediaMinSize_t": {
+    "message": "Kích thước tối thiểu để hiện thanh (px)"
+  },
+  "o_mediaMinSize_d": {
+    "message": "bỏ qua ảnh nhỏ như icon"
+  },
+  "o_dlFolder_t": {
+    "message": "Thư mục lưu (trong thư mục Downloads)"
+  },
+  "o_dlFolder_d": {
+    "message": "để trống = lưu thẳng vào Downloads"
+  },
+  "o_dlSaveAs_t": {
+    "message": "Hỏi nơi lưu mỗi lần"
+  },
+  "o_opt_off": {
+    "message": "Tắt"
+  },
+  "o_opt_referer_smart": {
+    "message": "Thông minh"
+  },
+  "o_opt_referer_none": {
+    "message": "Bỏ hẳn khi khác site"
+  },
+  "o_opt_referer_all": {
+    "message": "Bỏ hoàn toàn"
+  },
+  "o_opt_webrtc_off": {
+    "message": "Mặc định"
+  },
+  "o_opt_webrtc_public": {
+    "message": "Ẩn IP nội bộ"
+  },
+  "o_opt_webrtc_proxy": {
+    "message": "Chỉ qua proxy/VPN"
+  },
+  "o_opt_webrtc_kill": {
+    "message": "Tắt hẳn"
+  },
+  "o_btn_aak": {
+    "message": "Đăng ký filter AakList"
+  },
+  "o_ph_q": {
+    "message": "Tìm cài đặt..."
+  },
+  "o_ph_exclude": {
+    "message": "vd: example.com"
+  },
+  "o_ph_unOnly": {
+    "message": "vd: example.com"
+  },
+  "o_ph_dsOnlyList": {
+    "message": "vd: facebook.com"
+  },
+  "o_ph_dsExcept": {
+    "message": "vd: mail.google.com"
+  },
+  "o_tab_about": {
+    "message": "Giới thiệu"
+  },
+  "o_about_author": {
+    "message": "Tác giả"
+  },
+  "o_about_repo": {
+    "message": "Kho mã nguồn"
+  },
+  "actionTitle": {
+    "message": "Onipat - Cài đặt"
+  },
+  "filterMinSize": {
+    "message": "Kích cỡ tối thiểu (px)"
+  },
+  "filterMinHint": {
+    "message": "Loại ảnh có cạnh lớn nhất nhỏ hơn giá trị này (giúp bỏ icon)"
+  },
+  "filterAllColors": {
+    "message": "Tất cả màu"
+  },
+  "filterSrcAll": {
+    "message": "Tất cả nguồn"
+  },
+  "filterSrcSame": {
+    "message": "Chỉ cùng nguồn với trang"
+  },
+  "filterSrcDiff": {
+    "message": "Chỉ khác nguồn với trang"
+  },
+  "filterAnalyzing": {
+    "message": "Đang phân tích ảnh $P1$/$P2$...",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "filterCount": {
+    "message": "$P1$ / $P2$ ảnh",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "o_about_license": {
+    "message": "Giấy phép"
+  },
+  "o_about_license_v": {
+    "message": "giấy phép mã nguồn mở"
+  },
+  "col_black": {
+    "message": "Đen"
+  },
+  "col_dgray": {
+    "message": "Xám đậm"
+  },
+  "col_gray": {
+    "message": "Xám"
+  },
+  "col_lgray": {
+    "message": "Xám nhạt"
+  },
+  "col_white": {
+    "message": "Trắng"
+  },
+  "col_red": {
+    "message": "Đỏ"
+  },
+  "col_orange": {
+    "message": "Cam"
+  },
+  "col_yellow": {
+    "message": "Vàng"
+  },
+  "col_lime": {
+    "message": "Xanh chanh"
+  },
+  "col_green": {
+    "message": "Xanh lá"
+  },
+  "col_teal": {
+    "message": "Xanh mòng két"
+  },
+  "col_cyan": {
+    "message": "Xanh lơ"
+  },
+  "col_blue": {
+    "message": "Xanh dương"
+  },
+  "col_purple": {
+    "message": "Tím"
+  },
+  "col_pink": {
+    "message": "Hồng"
+  },
+  "col_brown": {
+    "message": "Nâu"
+  },
+  "o_lang_t": {
+    "message": "Ngôn ngữ"
+  },
+  "o_lang_d": {
+    "message": "áp dụng cho trang cài đặt, menu và thông báo; tên ext ở thanh công cụ theo ngôn ngữ trình duyệt"
+  },
+  "o_lang_auto": {
+    "message": "Tự động"
+  },
+  "o_about_follow": {
+    "message": "Theo dõi tôi trên"
+  },
+  "o_tab_backup": {
+    "message": "Sao lưu & khôi phục"
+  },
+  "o_h3_backup_1": {
+    "message": "Sao lưu"
+  },
+  "o_h3_backup_2": {
+    "message": "Khôi phục"
+  },
+  "o_h3_backup_3": {
+    "message": "Đặt lại"
+  },
+  "o_bk_export_t": {
+    "message": "Xuất cài đặt"
+  },
+  "o_bk_export_d": {
+    "message": "lưu toàn bộ cài đặt hiện tại ra tệp JSON"
+  },
+  "o_bk_export_btn": {
+    "message": "Xuất tệp"
+  },
+  "o_bk_import_t": {
+    "message": "Nhập cài đặt"
+  },
+  "o_bk_import_d": {
+    "message": "chọn tệp JSON đã xuất trước đó; chỉ nhận các mục hợp lệ, mục còn lại giữ nguyên"
+  },
+  "o_bk_import_btn": {
+    "message": "Chọn tệp..."
+  },
+  "o_bk_reset_t": {
+    "message": "Đặt lại mặc định"
+  },
+  "o_bk_reset_d": {
+    "message": "xoá mọi thay đổi và quay về cài đặt ban đầu"
+  },
+  "o_bk_reset_btn": {
+    "message": "Đặt lại"
+  },
+  "bkExported": {
+    "message": "Đã xuất cài đặt"
+  },
+  "bkImported": {
+    "message": "Đã khôi phục $P1$ mục cài đặt",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bkInvalid": {
+    "message": "Tệp không hợp lệ"
+  },
+  "bkResetConfirm": {
+    "message": "Đặt lại toàn bộ cài đặt về mặc định?"
+  },
+  "o_about_credits": {
+    "message": "Ghi công"
+  },
+  "o_about_aak_d": {
+    "message": "của Reek, nền tảng cho phần chặn script dò adblock"
+  },
+  "o_about_gd_d": {
+    "message": "API lấy link tải do Cường Nv phát triển, chia sẻ trên J2TEAM Launch"
+  },
+  "o_h3_site_4": {
+    "message": "Công cụ tìm kiếm & trí tuệ nhân tạo"
+  },
+  "m3dBusy": {
+    "message": "Đang xuất cảnh 3D thành GLB..."
+  },
+  "m3dDone": {
+    "message": "Đã lưu GLB"
+  },
+  "m3dEmpty": {
+    "message": "Không xuất được cảnh. Đợi model tải xong rồi thử lại (tải lại trang nếu cần)."
+  },
+  "m3dScene": {
+    "message": "Cảnh 3D (GLB)"
+  },
+  "o_classicSearch_t": {
+    "message": "Tìm kiếm cổ điển"
+  },
+  "o_classicSearch_d": {
+    "message": "luôn tìm kiếm không có AI trên Google (thêm udm=14) và Bing (thêm -ai vào từ khoá); bỏ qua tab Ảnh/Video/Tin tức của Google"
+  },
+  "o_searchNewTab_t": {
+    "message": "Mở liên kết kết quả trong tab mới"
+  },
+  "o_searchNewTab_d": {
+    "message": "trên Google và Bing, liên kết ra ngoài công cụ tìm kiếm luôn mở trong tab mới; liên kết trong cùng công cụ (trang tiếp, tab Ảnh...) giữ nguyên tab"
   }
 }

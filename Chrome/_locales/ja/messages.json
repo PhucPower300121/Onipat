@@ -1,9 +1,9 @@
 {
   "appDescription": {
-    "message": "あらゆる画像をキャプチャし、あらゆる場所を探索する。これぞOnipatです。"
+    "message": "障壁を取り払い、新たな地平へ。これがOnipatです！"
   },
   "pageTitle": {
-    "message": "ページ上の画像"
+    "message": "ページ上のメディア"
   },
   "refreshButton": {
     "message": "再スキャン"
@@ -15,12 +15,1231 @@
     "message": "現在のタブが見つかりません。"
   },
   "noImages": {
-    "message": "このページに画像は見つかりません。"
+    "message": "このページにメディアは見つかりません。"
   },
   "scanError": {
-    "message": "画像のスキャン中にエラーが発生しました。"
+    "message": "スキャン中にエラーが発生しました"
   },
   "downloadAllButton": {
     "message": "すべてダウンロード"
+  },
+  "pinButton": {
+    "message": "ピン留め"
+  },
+  "unpinButton": {
+    "message": "閉じる"
+  },
+  "tabImage": {
+    "message": "画像"
+  },
+  "tabVideo": {
+    "message": "動画"
+  },
+  "tabAudio": {
+    "message": "音声"
+  },
+  "tabModel": {
+    "message": "3D"
+  },
+  "downloadOne": {
+    "message": "保存"
+  },
+  "copyLink": {
+    "message": "リンクをコピー"
+  },
+  "cmdScan": {
+    "message": "Onipat メディアスキャナーを開く"
+  },
+  "menuScan": {
+    "message": "ページのメディアをスキャン (Onipat)"
+  },
+  "menuDownload": {
+    "message": "Onipat で保存"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "boostFail": {
+    "message": "ブーストできません: 音声ソースが WebAudio (CORS) をブロックしています。ページを再読み込みすると通常どおり再生できます"
+  },
+  "dlDone": {
+    "message": "ダウンロード完了: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dlError": {
+    "message": "ダウンロードエラー: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dlCanceled": {
+    "message": "キャンセルしました"
+  },
+  "dlMuxing": {
+    "message": "映像と音声を結合中..."
+  },
+  "dlSaving": {
+    "message": "ファイルを保存中..."
+  },
+  "noSourceLink": {
+    "message": "元のリンクを取得できません (blob/MSE ソース)"
+  },
+  "starting": {
+    "message": "開始中..."
+  },
+  "errorGeneric": {
+    "message": "エラー: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "linkCopied": {
+    "message": "リンクをコピーしました"
+  },
+  "noLinkToCopy": {
+    "message": "コピーできる元のリンクがありません"
+  },
+  "copyFailed": {
+    "message": "コピーできませんでした"
+  },
+  "speedReset": {
+    "message": "速度を 1× に戻す"
+  },
+  "keepPitch": {
+    "message": "ピッチを維持 (preservesPitch)"
+  },
+  "boostMax": {
+    "message": "最大 200% までブースト"
+  },
+  "withAudio": {
+    "message": "音声を含める"
+  },
+  "dlTabVideo": {
+    "message": "ビデオ"
+  },
+  "dlTabAudio": {
+    "message": "音声"
+  },
+  "dlTabSubs": {
+    "message": "字幕"
+  },
+  "findingStreams": {
+    "message": "ストリームを検索中..."
+  },
+  "noSubs": {
+    "message": "字幕が見つかりません"
+  },
+  "noStreamsMenu": {
+    "message": "ストリームをまだ取得できていません。数秒再生してからメニューを開き直してください"
+  },
+  "noStreamsScan": {
+    "message": "ストリームをまだ取得できていません。数秒再生してからもう一度お試しください"
+  },
+  "barDownload": {
+    "message": "ダウンロード"
+  },
+  "barSpeed": {
+    "message": "再生速度"
+  },
+  "barVolume": {
+    "message": "音量"
+  },
+  "barLoop": {
+    "message": "ループ"
+  },
+  "barLights": {
+    "message": "ライトオフ"
+  },
+  "barEnd": {
+    "message": "動画の最後へ移動"
+  },
+  "noEnd": {
+    "message": "ライブ配信: 終点がありません"
+  },
+  "barShot": {
+    "message": "現在のフレームを保存"
+  },
+  "noFrame": {
+    "message": "動画にまだフレームがありません"
+  },
+  "shotBlocked": {
+    "message": "キャプチャできません: 動画がフレームへのアクセスをブロックしています"
+  },
+  "shotBlockedDrm": {
+    "message": "キャプチャできません: 動画がフレームへのアクセスをブロックしています (CORS/DRM)"
+  },
+  "shotDone": {
+    "message": "フレームを保存しました"
+  },
+  "barPip": {
+    "message": "ピクチャーインピクチャー (PiP)"
+  },
+  "pipFail": {
+    "message": "この動画では PiP を有効にできません"
+  },
+  "pipUnsupported": {
+    "message": "Firefox は API 経由の PiP に未対応です: Ctrl+Shift+] か動画上の Firefox の PiP ボタンを使ってください"
+  },
+  "barCopyLink": {
+    "message": "リンクをコピー"
+  },
+  "linkSource": {
+    "message": "ソースのリンク"
+  },
+  "linkSourceNote": {
+    "message": "元のファイル / ストリーム"
+  },
+  "linkPage": {
+    "message": "ページのリンク"
+  },
+  "linkPageNote": {
+    "message": "ソースを含むページ"
+  },
+  "barHide": {
+    "message": "このバーを一時的に隠す"
+  },
+  "glbCaught": {
+    "message": "GLB モデル (ページから取得)"
+  },
+  "errNotJson": {
+    "message": "HTTP $P1$ (応答が JSON ではありません)",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApiNoFormat": {
+    "message": "API が形式を返しませんでした"
+  },
+  "errInterrupted": {
+    "message": "ダウンロードが中断されました"
+  },
+  "errHlsDrm": {
+    "message": "HLS は DRM ($P1$) を使用しており、非対応です",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errKeyFetch": {
+    "message": "復号鍵を取得できません (HTTP $P1$)",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errKeyBad": {
+    "message": "復号鍵が無効です"
+  },
+  "errM3u8NoVideo": {
+    "message": "m3u8 に映像ストリームがありません"
+  },
+  "errM3u8Empty": {
+    "message": "m3u8 が空です"
+  },
+  "errNoAudioTrack": {
+    "message": "動画に音声トラックがありません"
+  },
+  "errNoExtract": {
+    "message": "この形式は音声の抽出に未対応です"
+  },
+  "errSubEmpty": {
+    "message": "字幕が空です (サイトがトークンを要求している可能性があります)"
+  },
+  "errTooBig": {
+    "message": "大きすぎます"
+  },
+  "fmtOriginal": {
+    "message": "元"
+  },
+  "fmtNoAudio": {
+    "message": "音声なし"
+  },
+  "fmtMerge": {
+    "message": "結合"
+  },
+  "fmtM3u8": {
+    "message": "m3u8 ストリーム"
+  },
+  "fmtAudioFromVideo": {
+    "message": "動画から音声"
+  },
+  "fmtExtractFrom": {
+    "message": "$P1$ から抽出",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuCopyClean": {
+    "message": "宛先リンクをコピー (クリーン済み)"
+  },
+  "menuKeep": {
+    "message": "このタブを破棄しない"
+  },
+  "menuDsThis": {
+    "message": "このタブを破棄 (Onipat)"
+  },
+  "menuDsOthers": {
+    "message": "このウィンドウの他のタブを破棄"
+  },
+  "menuDsRight": {
+    "message": "右側のタブを破棄"
+  },
+  "menuDsLeft": {
+    "message": "左側のタブを破棄"
+  },
+  "menuDsOwins": {
+    "message": "他のウィンドウのタブを破棄"
+  },
+  "menuKeepSession": {
+    "message": "このセッション中"
+  },
+  "menuKeepDomain": {
+    "message": "このタブのドメインを除外に追加"
+  },
+  "menuKeepAllow": {
+    "message": "このタブの破棄を再び許可"
+  },
+  "menuCopyTab": {
+    "message": "このタブのリンクをコピー"
+  },
+  "toastKeepSession": {
+    "message": "このタブはこのセッション中は破棄されません"
+  },
+  "toastKeepAllow": {
+    "message": "このタブの破棄を再び許可しました"
+  },
+  "toastKeepDomain": {
+    "message": "$P1$ を破棄しない一覧に追加しました",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastCopyClean": {
+    "message": "宛先リンクをコピーしました (クリーン済み)"
+  },
+  "toastTabCopied": {
+    "message": "タブのリンクをコピーしました"
+  },
+  "scanBlocked": {
+    "message": "このページはスキャンを許可していません"
+  },
+  "reloadTitle": {
+    "message": "再読み込み中…"
+  },
+  "reloadHeading": {
+    "message": "メモリを解放中"
+  },
+  "reloadIn1": {
+    "message": "再読み込みまで"
+  },
+  "reloadIn2": {
+    "message": "秒"
+  },
+  "reloadNow": {
+    "message": "今すぐ再読み込み"
+  },
+  "o_tab_general": {
+    "message": "一般"
+  },
+  "o_tab_media": {
+    "message": "ダウンロードとメディア"
+  },
+  "o_tab_block": {
+    "message": "ブロックとクリーンアップ"
+  },
+  "o_tab_copy": {
+    "message": "右クリックとコピー"
+  },
+  "o_tab_privacy": {
+    "message": "プライバシーとリンク"
+  },
+  "o_tab_gpu": {
+    "message": "CPU と GPU"
+  },
+  "o_tab_ram": {
+    "message": "RAM とメモリ"
+  },
+  "o_tab_site": {
+    "message": "サイト別設定"
+  },
+  "o_h3_general_1": {
+    "message": "拡張機能"
+  },
+  "o_h3_general_2": {
+    "message": "除外"
+  },
+  "o_h3_block_1": {
+    "message": "広告とトラッカー"
+  },
+  "o_h3_block_2": {
+    "message": "gstatic とウェブフォント"
+  },
+  "o_h3_block_3": {
+    "message": "ページのクリーンアップ"
+  },
+  "o_h3_copy_1": {
+    "message": "ブロックされた操作の解除"
+  },
+  "o_h3_copy_2": {
+    "message": "適用範囲"
+  },
+  "o_note_copy": {
+    "message": "独自のメニューやショートカットを持つサイト (Google ドキュメントなど) が動作しなくなる場合があるため、初期設定ではオフです。適用するサイトの一覧と併用してください。"
+  },
+  "o_h3_privacy_1": {
+    "message": "Referer"
+  },
+  "o_h3_privacy_2": {
+    "message": "トラッキング対策"
+  },
+  "o_h3_privacy_3": {
+    "message": "URL とリダイレクト"
+  },
+  "o_h3_gpu_1": {
+    "message": "Canvas と WebGL"
+  },
+  "o_h3_gpu_2": {
+    "message": "フレームと効果"
+  },
+  "o_h3_ram_1": {
+    "message": "タブ"
+  },
+  "o_h3_ram_2": {
+    "message": "破棄の設定"
+  },
+  "o_h3_ram_3": {
+    "message": "破棄しない条件"
+  },
+  "o_h3_ram_4": {
+    "message": "例外と追加機能"
+  },
+  "o_h3_ram_5": {
+    "message": "その他のタブ設定"
+  },
+  "o_h3_ram_6": {
+    "message": "ウェブページ"
+  },
+  "o_h3_ram_7": {
+    "message": "非表示要素、画像、動画"
+  },
+  "o_h3_site_1": {
+    "message": "YouTube"
+  },
+  "o_h3_site_2": {
+    "message": "音声"
+  },
+  "o_h3_site_3": {
+    "message": "AI チャットサイト"
+  },
+  "o_h3_media_1": {
+    "message": "メディアツールバー"
+  },
+  "o_h3_media_2": {
+    "message": "ダウンロード"
+  },
+  "o_h3_media_3": {
+    "message": "メディアスキャナー"
+  },
+  "o_note_media": {
+    "message": "ページにダウンロード可能なストリームがない場合 (YouTube など)、Onipat はページのリンクを <b>gendownload.com</b> に送ってダウンロードリンクを取得します。"
+  },
+  "o_note_media2": {
+    "message": "<b>Alt+F</b> か、ページを右クリックして「ページのメディアをスキャン (Onipat)」を選ぶと、画像・動画・音声・3D モデルを一覧表示してダウンロードできます。メディアやリンクを右クリックして「Onipat でダウンロード」を選ぶと、すばやく保存できます。"
+  },
+  "o_on_t": {
+    "message": "拡張機能を有効にする"
+  },
+  "o_exclude_t": {
+    "message": "除外サイト"
+  },
+  "o_exclude_d": {
+    "message": "これらのドメインではすべての機能が無効になります。1 行に 1 ドメイン"
+  },
+  "o_blockAds_t": {
+    "message": "広告をブロック"
+  },
+  "o_blockAds_d": {
+    "message": "ブロックを悟られないよう、成功を返すスタブに置き換えます。YouTube は対象外"
+  },
+  "o_blockTrackers_t": {
+    "message": "拡張トラッカー/アナリティクスをブロック"
+  },
+  "o_blockAntiAB_t": {
+    "message": "adblock 検出スクリプトをブロック"
+  },
+  "o_blockAntiAB_d": {
+    "message": "adblock 検出スクリプト (FuckAdBlock、BlockAdBlock、PageFair など) をブロックし、サイトごとに Anti-Adblock Killer を再現します"
+  },
+  "o_aak_t": {
+    "message": "adblock 用 AakList フィルター"
+  },
+  "o_aak_d": {
+    "message": "uBlock Origin/AdGuard/ABP に登録すると、ネットワークレベルのブロックを補完できます"
+  },
+  "o_stubTrackers_t": {
+    "message": "トラッカー/ピクセルを軽量スタブに置き換え"
+  },
+  "o_stubTrackers_d": {
+    "message": "GA、FB Pixel、Hotjar、Clarity、TikTok など"
+  },
+  "o_stubGTM_t": {
+    "message": "Google Tag Manager も置き換える"
+  },
+  "o_stubGTM_d": {
+    "message": "一部のサイトが動作しなくなる場合があります"
+  },
+  "o_blockGoogleExtras_t": {
+    "message": "Google の補助サービスをブロック"
+  },
+  "o_blockGoogleExtras_d": {
+    "message": "アカウントバーの iframe、フィードバック、ログ/テレメトリ。アカウントバーが表示されなくなる場合があります"
+  },
+  "o_blockGstatic_t": {
+    "message": "文脈に応じて gstatic をブロック"
+  },
+  "o_blockGstatic_d": {
+    "message": "YouTube を含むすべてのサイトで gstatic をブロックします。下で許可したサイトは除きます"
+  },
+  "o_gstaticCtx_t": {
+    "message": "gstatic を自由に使えるサイト"
+  },
+  "o_gstaticCtx_d": {
+    "message": "1 行に 1 ドメイン。google.com は常に許可されます"
+  },
+  "o_gstaticKeep_t": {
+    "message": "常に許可する gstatic のパス"
+  },
+  "o_gstaticKeep_d": {
+    "message": "1 項目 1 文字列、スペース区切り (recaptcha、youtube など)"
+  },
+  "o_blockFonts_t": {
+    "message": "ウェブフォントの読み込みをブロック (アイコンフォントを除く)"
+  },
+  "o_blockFonts_d": {
+    "message": "システムフォントを使って RAM/CPU を節約します。ドキュメント系サイト (Google ドキュメント、Microsoft 365、Canva、Figma、Notion など) は自動で除外されます"
+  },
+  "o_fontKeep_t": {
+    "message": "常にフォントを読み込むサイト"
+  },
+  "o_fontKeep_d": {
+    "message": "1 行に 1 ドメイン。これらのサイトでは常にフォントを読み込みます"
+  },
+  "o_tidy_t": {
+    "message": "ページ内の不要なタグを削除"
+  },
+  "o_tidy_d": {
+    "message": "JSON-LD、og/twitter メタタグ、不要な preconnect/prefetch リンクを削除します"
+  },
+  "o_tidyScripts_t": {
+    "message": "実行済みの大きなインラインスクリプトの内容を消去"
+  },
+  "o_tidyScripts_d": {
+    "message": "実行後、2KB 以上のインラインスクリプトの内容を消去します。一部のサイトが動作しなくなる場合があります"
+  },
+  "o_cssPrune_t": {
+    "message": "未使用の CSS をメモリから削除 (試験的)"
+  },
+  "o_cssPrune_d": {
+    "message": "ページ読み込み後、どの要素にも一致しない CSS ルールを削除し、必要になれば自動で復元します。数千ルールあるページで効果的です"
+  },
+  "o_cssVarPrune_t": {
+    "message": "未使用の CSS 変数を削除 (試験的)"
+  },
+  "o_cssVarPrune_d": {
+    "message": "どこからも参照されない CSS 変数を削除し、ページが変数を読み取ったり使用したりすると自動で復元します"
+  },
+  "o_noSW_t": {
+    "message": "Service Worker の登録をブロック"
+  },
+  "o_noSW_d": {
+    "message": "バックグラウンドプロセスとキャッシュを減らします。PWA のオフライン/プッシュは使えなくなります。登録済みの Worker は残ります"
+  },
+  "o_unRight_t": {
+    "message": "ブロックされた領域で右クリックを許可"
+  },
+  "o_unRight_d": {
+    "message": "右クリックを禁止するスクリプトをブロックします。ページ独自のメニューは表示されず、Firefox のメニューが通常どおり表示されます"
+  },
+  "o_unSelect_t": {
+    "message": "テキスト選択とコピーを許可"
+  },
+  "o_unSelect_d": {
+    "message": "テキスト選択を強制的に有効にし、ページの selectstart/copy/cut/dragstart イベントをブロックします"
+  },
+  "o_unKeys_t": {
+    "message": "ブロックされたショートカットを許可"
+  },
+  "o_unKeys_d": {
+    "message": "Ctrl+C/X/A/U/S/P、F12、Ctrl+Shift+I/J/C。入力欄での入力中は適用されません"
+  },
+  "o_unOnly_t": {
+    "message": "次のサイトにのみ適用"
+  },
+  "o_unOnly_d": {
+    "message": "空欄 = すべてのサイト (除外リストを除く)。1 行に 1 ドメイン"
+  },
+  "o_referer_t": {
+    "message": "Referer をブロック"
+  },
+  "o_referer_d": {
+    "message": "「スマート」: 別サイトには送信せず、リソースにはオリジンのみ送信します。document.referrer も隠します"
+  },
+  "o_referKeep_t": {
+    "message": "Referer を維持するドメイン"
+  },
+  "o_referKeep_d": {
+    "message": "ホットリンク/埋め込み対策で Referer が必要なサイト (例: youtube.com、pximg.net)"
+  },
+  "o_webrtc_t": {
+    "message": "WebRTC による IP 漏えい対策"
+  },
+  "o_webrtc_d": {
+    "message": "「ローカル IP を隠す」はビデオ通話が使えます。「完全に無効」はすべての WebRTC をブロックします"
+  },
+  "o_canvasNoise_t": {
+    "message": "Canvas フィンガープリントにノイズを追加"
+  },
+  "o_canvasNoise_d": {
+    "message": "文字を描画した小さな Canvas の読み戻し時にごく軽いノイズを加えます"
+  },
+  "o_fontSpoof_t": {
+    "message": "インストール済みフォント一覧を偽装"
+  },
+  "o_fontSpoof_d": {
+    "message": "スクリプトには下の一覧のフォントとページのウェブフォントだけが見えます"
+  },
+  "o_fontAllow_t": {
+    "message": "許可するフォント (カンマ区切り)"
+  },
+  "o_fontAllow_d": {
+    "message": "一覧にない追加フォントは隠されます"
+  },
+  "o_hideDR_t": {
+    "message": "ページのスクリプトから Dark Reader の痕跡を隠す"
+  },
+  "o_hideDR_d": {
+    "message": "darkreader の meta/style/属性や --darkreader 変数をページのスクリプトから隠します"
+  },
+  "o_cleanUrl_t": {
+    "message": "URL からトラッキングパラメーターを削除"
+  },
+  "o_cleanUrl_d": {
+    "message": "utm_*、fbclid、gclid、igshid、si (YouTube)、ref_src、spm、Amazon の /ref= など"
+  },
+  "o_cleanExtra_t": {
+    "message": "追加で削除するパラメーター"
+  },
+  "o_cleanExtra_d": {
+    "message": "パラメーター名をスペースまたはカンマで区切って入力"
+  },
+  "o_skipRedirect_t": {
+    "message": "中間リダイレクトページをスキップ"
+  },
+  "o_skipRedirect_d": {
+    "message": "Google、Facebook、YouTube、Reddit、Steam、LinkedIn、Bing、DuckDuckGo など"
+  },
+  "o_skipRedirectGeneric_t": {
+    "message": "一般的なパターンのリダイレクトをスキップ"
+  },
+  "o_skipRedirectGeneric_d": {
+    "message": "/out、/redirect、/away?url=... のように別ドメインへ飛ぶパス"
+  },
+  "o_skipInterstitial_t": {
+    "message": "遷移先 URL が見えない中間ページを高速化"
+  },
+  "o_skipInterstitial_d": {
+    "message": "/goto、/out、/away などの中間ページ: 遷移先 URL を取得してすぐに移動します"
+  },
+  "o_hideCanvas_t": {
+    "message": "非表示の Canvas を描画しない"
+  },
+  "o_hideCanvas_d": {
+    "message": "display:none、opacity 0、サイズ 0"
+  },
+  "o_offscreen_t": {
+    "message": "画面外の Canvas も描画しない"
+  },
+  "o_offscreen_d": {
+    "message": "より節約できますが、スクロールで表示された際に一瞬空白になる場合があります"
+  },
+  "o_glLow_t": {
+    "message": "省電力 WebGL"
+  },
+  "o_glLow_d": {
+    "message": "アンチエイリアスをオフ + 低消費電力 GPU"
+  },
+  "o_dpr_t": {
+    "message": "devicePixelRatio を制限"
+  },
+  "o_dpr_d": {
+    "message": "Canvas のピクセル数を減らします"
+  },
+  "o_textCache_t": {
+    "message": "measureText をキャッシュ"
+  },
+  "o_textCache_d": {
+    "message": "Canvas 上で独自に文字を配置するサイトでの再計算を減らします。フォントの読み込み完了時にキャッシュを自動消去します"
+  },
+  "o_opaqueHosts_t": {
+    "message": "次のドメインで不透明 Canvas (alpha:false) を使用"
+  },
+  "o_opaqueHosts_d": {
+    "message": "文字描画が高速になりますが、透明な背景は黒になります。独自に背景を塗るサイト (例: docs.google.com) のみ。1 行に 1 ドメイン"
+  },
+  "o_fps_t": {
+    "message": "アニメーションの FPS を制限 (rAF)"
+  },
+  "o_idleFps_t": {
+    "message": "アイドル時/フォーカスなし時の FPS"
+  },
+  "o_idleFps_d": {
+    "message": "3 秒間操作がないか、フォーカスを失うと FPS を下げます。動画の再生中と YouTube では無効です"
+  },
+  "o_noAnim_t": {
+    "message": "CSS アニメーション/トランジションを無効化"
+  },
+  "o_lightFx_t": {
+    "message": "GPU エフェクトを軽減"
+  },
+  "o_lightFx_d": {
+    "message": "backdrop-filter と will-change をオフにします (レイヤーと RAM/GPU を節約)"
+  },
+  "o_passive_t": {
+    "message": "スクロール/タッチのリスナーを既定で passive にする"
+  },
+  "o_passive_d": {
+    "message": "スクロールが滑らかになります。preventDefault を使う地図、ズーム、カルーセルが動作しなくなる場合があります"
+  },
+  "o_cvAuto_t": {
+    "message": "article/listitem に content-visibility を適用"
+  },
+  "o_cvAuto_d": {
+    "message": "強力な設定: カード内のドロップダウンメニューが切れる場合があります"
+  },
+  "o_discardMin_t": {
+    "message": "バックグラウンドタブを破棄するまでの時間 (分)"
+  },
+  "o_discardMin_d": {
+    "message": "0 = オフ。固定タブと音声再生中のタブは対象外"
+  },
+  "o_dsMinTabs_t": {
+    "message": "バックグラウンドタブがこの数を超えたときのみ破棄"
+  },
+  "o_dsMinTabs_d": {
+    "message": "0 = 上の時間を過ぎたら常に破棄"
+  },
+  "o_dsMaxCheck_t": {
+    "message": "1 回のスキャンで確認するタブの最大数"
+  },
+  "o_dsMaxCheck_d": {
+    "message": "毎分スキャンし、古いタブから確認します。0 = 無制限"
+  },
+  "o_dsJobs_t": {
+    "message": "同時に実行する破棄ジョブ数"
+  },
+  "o_dsJobs_d": {
+    "message": "負荷を避けるためバッチで破棄します"
+  },
+  "o_dsOnly_t": {
+    "message": "次のドメインのみ破棄"
+  },
+  "o_dsOnlyList_t": {
+    "message": "ドメイン一覧"
+  },
+  "o_dsOnlyList_d": {
+    "message": "1 行に 1 ドメイン (サブドメインを含む)、または URL に対する /パターン/ 形式の正規表現"
+  },
+  "o_dsPinned_t": {
+    "message": "固定タブも破棄する"
+  },
+  "o_dsPinned_d": {
+    "message": "自動破棄とコンテキストメニューに適用されます"
+  },
+  "o_dsStartup_t": {
+    "message": "ブラウザー起動時に固定していないタブをすべて破棄"
+  },
+  "o_dsStartupPinned_t": {
+    "message": "ブラウザー起動時に固定タブも破棄"
+  },
+  "o_dsIdleOnly_t": {
+    "message": "コンピューターがアイドル状態のときのみ破棄"
+  },
+  "o_dsIdleMin_t": {
+    "message": "アイドルと見なす無操作時間 (分)"
+  },
+  "o_dsIdleMin_d": {
+    "message": "最小 15 秒"
+  },
+  "o_dsKeepAudible_t": {
+    "message": "音声を再生中のタブは破棄しない"
+  },
+  "o_dsKeepPaused_t": {
+    "message": "一時停止中のメディアプレーヤーがあるタブは破棄しない"
+  },
+  "o_dsKeepPaused_d": {
+    "message": "途中まで再生して停止した動画/音声"
+  },
+  "o_dsKeepForm_t": {
+    "message": "未送信のフォーム入力があるタブは破棄しない"
+  },
+  "o_dsKeepForm_d": {
+    "message": "入力欄、テキストエリア、エディターが初期状態から変更されている場合"
+  },
+  "o_dsKeepNotif_t": {
+    "message": "通知を表示できるタブは破棄しない"
+  },
+  "o_dsKeepNotif_d": {
+    "message": "通知の権限が許可されているサイト"
+  },
+  "o_dsKeepOffline_t": {
+    "message": "オフライン時は破棄しない"
+  },
+  "o_dsExcept_t": {
+    "message": "次のドメイン/正規表現に一致するタブは破棄しない"
+  },
+  "o_dsExcept_d": {
+    "message": "1 行に 1 ドメイン、または URL に対する /パターン/ 形式の正規表現"
+  },
+  "o_dsNow_t": {
+    "message": "タブが非アクティブになったらすぐ破棄するホスト名"
+  },
+  "o_dsNow_d": {
+    "message": "1 行に 1 ホスト名。上記の条件は引き続き適用されます"
+  },
+  "o_dsMenuTab_t": {
+    "message": "タブのコンテキストメニューに破棄項目を表示"
+  },
+  "o_dsMenuTab_d": {
+    "message": "このタブ、他のタブ、右/左のタブ、他のウィンドウを破棄、タブのリンクをコピー"
+  },
+  "o_dsZzz_t": {
+    "message": "破棄したタブのタイトルを「Zzz タイトル」にする"
+  },
+  "o_dsZzz_d": {
+    "message": "どのタブが破棄されたか分かるようにします。タブを開き直すとタイトルは元に戻ります"
+  },
+  "o_mediaDiscardMin_t": {
+    "message": "音声再生中のタブがあるとき: バックグラウンドタブを破棄するまでの時間 (分)"
+  },
+  "o_mediaDiscardMin_d": {
+    "message": "0 = オフ。再生中のタブの CPU/RAM を確保します。固定タブは対象外"
+  },
+  "o_superReload_t": {
+    "message": "スーパーリロード"
+  },
+  "o_superReload_d": {
+    "message": "ページの再読み込み時、拡張機能の空白ページへ一時的に切り替えてメモリを解放し、同じ URL を再読み込みしてスクロール位置を復元します。開いてから 8 秒未満のページは対象外です。フォームの入力内容は保持されません。"
+  },
+  "o_superReloadDelay_t": {
+    "message": "スーパーリロード: 待機時間 (秒)"
+  },
+  "o_superReloadDelay_d": {
+    "message": "1 〜 30"
+  },
+  "o_recycle_t": {
+    "message": "SPA のルート変更 N 回ごとにページを再生成"
+  },
+  "o_recycle_d": {
+    "message": "0 = オフ。N 回ルートが変わったら実際のページを再読み込みしてメモリを解放します。メディア再生中や入力中、YouTube では行いません"
+  },
+  "o_bgTimers_t": {
+    "message": "非表示タブの setInterval を間引く (ms)"
+  },
+  "o_bgTimers_d": {
+    "message": "非表示タブでこの値より短い interval を延ばします。メディア再生中やビデオ通話中は対象外"
+  },
+  "o_minTimer_t": {
+    "message": "16ms 未満の setInterval を 16ms に補正"
+  },
+  "o_minTimer_d": {
+    "message": "過度に短いポーリングを抑えます"
+  },
+  "o_muteConsole_t": {
+    "message": "ページの console.log を無効化"
+  },
+  "o_muteConsole_d": {
+    "message": "ログが多いサイトで CPU/RAM を節約します。warn/error は残ります。デバッグ中はおすすめしません"
+  },
+  "o_skipHidden_t": {
+    "message": "表示されていない要素を処理しない"
+  },
+  "o_skipHidden_d": {
+    "message": "非表示 (display:none) の画像/動画の読み込みを表示されるまで遅らせます。音声は対象外"
+  },
+  "o_skipHiddenFrames_t": {
+    "message": "非表示の iframe にも適用"
+  },
+  "o_skipHiddenFrames_d": {
+    "message": "非表示の iframe は表示されるまで about:blank のままにします。ログイン/決済の iframe が動作しなくなる場合があります"
+  },
+  "o_lazy_t": {
+    "message": "画像/iframe の遅延読み込み + 非同期デコード"
+  },
+  "o_imgWidth_t": {
+    "message": "画像の幅を固定 (px)"
+  },
+  "o_imgWidth_d": {
+    "message": "最も近い srcset の候補を選択します。0 = オフ"
+  },
+  "o_pauseVideo_t": {
+    "message": "表示領域外のバックグラウンド動画を一時停止"
+  },
+  "o_pauseVideo_d": {
+    "message": "ミュートで loop/autoplay の動画のみ"
+  },
+  "o_ytH264_t": {
+    "message": "H.264 を強制 (VP9/AV1 をブロック)"
+  },
+  "o_ytH264_d": {
+    "message": "最大 1080p、ハードウェアデコードを使用"
+  },
+  "o_ytFacade_t": {
+    "message": "未再生の YouTube 埋め込みをサムネイルに置き換え"
+  },
+  "o_ytFacade_d": {
+    "message": "未再生の YouTube iframe はカバー画像のみ表示し、クリックでプレーヤーを読み込みます。API でプレーヤーを制御するサイトは動作しなくなる場合があります"
+  },
+  "o_ytAdaptive_t": {
+    "message": "コマ落ち時に YouTube の画質を自動で下げる"
+  },
+  "o_ytAdaptive_d": {
+    "message": "6 秒間に 15% 超のフレームが落ちると 1 段階下げます (480p 未満にはしません)"
+  },
+  "o_ytNoAmbient_t": {
+    "message": "アンビエントモード (シネマティック) を無効化"
+  },
+  "o_ytNoAmbient_d": {
+    "message": "動画の周囲の光の効果を隠します。常に CPU/GPU/RAM を消費するためです"
+  },
+  "o_ytNonstop_t": {
+    "message": "YouTube ノンストップ"
+  },
+  "o_ytNonstop_d": {
+    "message": "「視聴を続けますか?」に自動で応答し、操作がなくても YouTube が一時停止しないようにします (YouTube Music も対象)"
+  },
+  "o_ytCapFix_t": {
+    "message": "字幕が重くなったら自動でリセット"
+  },
+  "o_ytCapFix_d": {
+    "message": "字幕の DOM が大きくなりすぎたら字幕をオフ/オンし直し、字幕の CSS を軽くします"
+  },
+  "o_ytCapNodes_t": {
+    "message": "字幕ノード数のしきい値"
+  },
+  "o_ytCapNodes_d": {
+    "message": "既定は 150。まだ重い場合は下げてください"
+  },
+  "o_ytCapEvery_t": {
+    "message": "定期リセット (分)"
+  },
+  "o_ytCapEvery_d": {
+    "message": "0 = しきい値を超えたときのみリセット"
+  },
+  "o_audioBuf_t": {
+    "message": "より大きいオーディオバッファー (Web Audio)"
+  },
+  "o_audioBuf_d": {
+    "message": "Web Audio のバッファーを増やしてノイズ/途切れを減らします。遅延は増えます (ゲームや DAW には不向き)"
+  },
+  "o_chatOpt_t": {
+    "message": "古いメッセージに content-visibility を適用"
+  },
+  "o_chatOpt_d": {
+    "message": "長いチャットでの入力の引っかかりを減らします"
+  },
+  "o_wsBatch_t": {
+    "message": "WebSocket メッセージをまとめる (ms)"
+  },
+  "o_wsBatch_d": {
+    "message": "ストリーミング中の描画回数を減らします。0 = オフ"
+  },
+  "o_mediaBar_t": {
+    "message": "メディアにカーソルを合わせたときツールバーを表示"
+  },
+  "o_mediaBar_d": {
+    "message": "画像: 保存、リンクのコピー。動画/音声: ダウンロード (画質・字幕を選択)、速度、音量 (最大 200%)、ループ、PiP、リンクのコピー。3D モデル: GLB を保存。X ボタンでバーを一時的に隠せます。"
+  },
+  "o_mediaMinSize_t": {
+    "message": "バーを表示する最小サイズ (px)"
+  },
+  "o_mediaMinSize_d": {
+    "message": "アイコンなどの小さな画像は無視します"
+  },
+  "o_dlFolder_t": {
+    "message": "保存先フォルダー (ダウンロード内)"
+  },
+  "o_dlFolder_d": {
+    "message": "空欄 = ダウンロードフォルダーに直接保存"
+  },
+  "o_dlSaveAs_t": {
+    "message": "毎回保存先を確認する"
+  },
+  "o_opt_off": {
+    "message": "オフ"
+  },
+  "o_opt_referer_smart": {
+    "message": "スマート"
+  },
+  "o_opt_referer_none": {
+    "message": "別サイトでは完全に送らない"
+  },
+  "o_opt_referer_all": {
+    "message": "常に送らない"
+  },
+  "o_opt_webrtc_off": {
+    "message": "既定"
+  },
+  "o_opt_webrtc_public": {
+    "message": "ローカル IP を隠す"
+  },
+  "o_opt_webrtc_proxy": {
+    "message": "プロキシ/VPN 経由のみ"
+  },
+  "o_opt_webrtc_kill": {
+    "message": "完全に無効"
+  },
+  "o_btn_aak": {
+    "message": "AakList フィルターを登録"
+  },
+  "o_ph_q": {
+    "message": "設定を検索..."
+  },
+  "o_ph_exclude": {
+    "message": "例: example.com"
+  },
+  "o_ph_unOnly": {
+    "message": "例: example.com"
+  },
+  "o_ph_dsOnlyList": {
+    "message": "例: facebook.com"
+  },
+  "o_ph_dsExcept": {
+    "message": "例: mail.google.com"
+  },
+  "o_tab_about": {
+    "message": "概要"
+  },
+  "o_about_author": {
+    "message": "作者"
+  },
+  "o_about_repo": {
+    "message": "リポジトリ"
+  },
+  "actionTitle": {
+    "message": "Onipat - 設定"
+  },
+  "filterMinSize": {
+    "message": "最小サイズ (px)"
+  },
+  "filterMinHint": {
+    "message": "長辺がこの値より小さい画像を除外します (アイコン除け)"
+  },
+  "filterAllColors": {
+    "message": "すべての色"
+  },
+  "filterSrcAll": {
+    "message": "すべてのソース"
+  },
+  "filterSrcSame": {
+    "message": "同一オリジンのみ"
+  },
+  "filterSrcDiff": {
+    "message": "別オリジンのみ"
+  },
+  "filterAnalyzing": {
+    "message": "画像を解析中 $P1$/$P2$...",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "filterCount": {
+    "message": "$P1$ / $P2$ 枚",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "o_about_license": {
+    "message": "ライセンス"
+  },
+  "o_about_license_v": {
+    "message": "オープンソースライセンス"
+  },
+  "col_black": {
+    "message": "黒"
+  },
+  "col_dgray": {
+    "message": "ダークグレー"
+  },
+  "col_gray": {
+    "message": "グレー"
+  },
+  "col_lgray": {
+    "message": "ライトグレー"
+  },
+  "col_white": {
+    "message": "白"
+  },
+  "col_red": {
+    "message": "赤"
+  },
+  "col_orange": {
+    "message": "オレンジ"
+  },
+  "col_yellow": {
+    "message": "黄"
+  },
+  "col_lime": {
+    "message": "ライム"
+  },
+  "col_green": {
+    "message": "緑"
+  },
+  "col_teal": {
+    "message": "ティール"
+  },
+  "col_cyan": {
+    "message": "シアン"
+  },
+  "col_blue": {
+    "message": "青"
+  },
+  "col_purple": {
+    "message": "紫"
+  },
+  "col_pink": {
+    "message": "ピンク"
+  },
+  "col_brown": {
+    "message": "茶"
+  },
+  "o_lang_t": {
+    "message": "言語"
+  },
+  "o_lang_d": {
+    "message": "設定ページ、メニュー、通知に適用されます。拡張機能名はブラウザーの言語に従います"
+  },
+  "o_lang_auto": {
+    "message": "自動"
+  },
+  "o_about_follow": {
+    "message": "フォローはこちら"
+  },
+  "o_tab_backup": {
+    "message": "バックアップと復元"
+  },
+  "o_h3_backup_1": {
+    "message": "バックアップ"
+  },
+  "o_h3_backup_2": {
+    "message": "復元"
+  },
+  "o_h3_backup_3": {
+    "message": "リセット"
+  },
+  "o_bk_export_t": {
+    "message": "設定のエクスポート"
+  },
+  "o_bk_export_d": {
+    "message": "現在の設定をすべて JSON ファイルに保存します"
+  },
+  "o_bk_export_btn": {
+    "message": "ファイルを出力"
+  },
+  "o_bk_import_t": {
+    "message": "設定のインポート"
+  },
+  "o_bk_import_d": {
+    "message": "以前にエクスポートした JSON ファイルを選択します。有効な項目のみ適用され、他は変更されません"
+  },
+  "o_bk_import_btn": {
+    "message": "ファイルを選択..."
+  },
+  "o_bk_reset_t": {
+    "message": "初期設定に戻す"
+  },
+  "o_bk_reset_d": {
+    "message": "すべての変更を破棄して初期設定に戻します"
+  },
+  "o_bk_reset_btn": {
+    "message": "リセット"
+  },
+  "bkExported": {
+    "message": "設定をエクスポートしました"
+  },
+  "bkImported": {
+    "message": "$P1$ 件の設定を復元しました",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bkInvalid": {
+    "message": "無効なファイルです"
+  },
+  "bkResetConfirm": {
+    "message": "すべての設定を初期設定に戻しますか?"
+  },
+  "o_about_credits": {
+    "message": "クレジット"
+  },
+  "o_about_aak_d": {
+    "message": "Reek 氏による、adblock 検出ブロック機能の基盤"
+  },
+  "o_about_gd_d": {
+    "message": "Cường Nv 氏が開発したダウンロードリンク API (J2TEAM Launch で公開)"
+  },
+  "o_h3_site_4": {
+    "message": "検索エンジンとAI"
+  },
+  "m3dBusy": {
+    "message": "3DシーンをGLBに書き出しています..."
+  },
+  "m3dDone": {
+    "message": "GLBを保存しました"
+  },
+  "m3dEmpty": {
+    "message": "シーンを書き出せません。読み込み完了後に再試行してください（必要ならページを再読み込み）。"
+  },
+  "m3dScene": {
+    "message": "3Dシーン (GLB)"
+  },
+  "o_classicSearch_t": {
+    "message": "クラシック検索"
+  },
+  "o_classicSearch_d": {
+    "message": "GoogleではAIなしで検索（udm=14を付与）、Bingでは検索語に-aiを付与します。Googleの画像/動画/ニュースタブは対象外"
+  },
+  "o_searchNewTab_t": {
+    "message": "検索結果のリンクを新しいタブで開く"
+  },
+  "o_searchNewTab_d": {
+    "message": "GoogleとBingで、検索ツール外へのリンクを常に新しいタブで開きます。同じツール内（次のページ、画像タブなど）は同じタブのままです"
   }
 }

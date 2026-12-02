@@ -1,9 +1,9 @@
 {
   "appDescription": {
-    "message": "Capture every image, explore everywhere. This is Onipat."
+    "message": "Break barriers, reach new horizons. This is Onipat!"
   },
   "pageTitle": {
-    "message": "Images on Page"
+    "message": "Media on Page"
   },
   "refreshButton": {
     "message": "Rescan"
@@ -15,12 +15,1231 @@
     "message": "No current tab found."
   },
   "noImages": {
-    "message": "No images found on this page."
+    "message": "No media found on this page."
   },
   "scanError": {
-    "message": "Error scanning for images."
+    "message": "Error scanning"
   },
   "downloadAllButton": {
     "message": "Download All"
+  },
+  "pinButton": {
+    "message": "Pin"
+  },
+  "unpinButton": {
+    "message": "Close"
+  },
+  "tabImage": {
+    "message": "Images"
+  },
+  "tabVideo": {
+    "message": "Videos"
+  },
+  "tabAudio": {
+    "message": "Audio"
+  },
+  "tabModel": {
+    "message": "3D"
+  },
+  "downloadOne": {
+    "message": "Download"
+  },
+  "copyLink": {
+    "message": "Copy link"
+  },
+  "cmdScan": {
+    "message": "Open the Onipat media scanner"
+  },
+  "menuScan": {
+    "message": "Scan page media (Onipat)"
+  },
+  "menuDownload": {
+    "message": "Download with Onipat"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "boostFail": {
+    "message": "Cannot boost: the audio source blocks WebAudio (CORS). Reload the page to listen normally"
+  },
+  "dlDone": {
+    "message": "Download finished: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dlError": {
+    "message": "Download error: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dlCanceled": {
+    "message": "Canceled"
+  },
+  "dlMuxing": {
+    "message": "Merging video + audio..."
+  },
+  "dlSaving": {
+    "message": "Saving file..."
+  },
+  "noSourceLink": {
+    "message": "Could not get the original link (blob/MSE source)"
+  },
+  "starting": {
+    "message": "Starting..."
+  },
+  "errorGeneric": {
+    "message": "Error: $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "linkCopied": {
+    "message": "Link copied"
+  },
+  "noLinkToCopy": {
+    "message": "No original link to copy"
+  },
+  "copyFailed": {
+    "message": "Could not copy"
+  },
+  "speedReset": {
+    "message": "Reset speed to 1×"
+  },
+  "keepPitch": {
+    "message": "Preserve pitch (preservesPitch)"
+  },
+  "boostMax": {
+    "message": "Boost up to 200%"
+  },
+  "withAudio": {
+    "message": "Include audio"
+  },
+  "dlTabVideo": {
+    "message": "Video"
+  },
+  "dlTabAudio": {
+    "message": "Audio"
+  },
+  "dlTabSubs": {
+    "message": "Subtitles"
+  },
+  "findingStreams": {
+    "message": "Looking for streams..."
+  },
+  "noSubs": {
+    "message": "No subtitles found"
+  },
+  "noStreamsMenu": {
+    "message": "No stream captured yet. Play for a few seconds, then reopen the menu"
+  },
+  "noStreamsScan": {
+    "message": "No stream captured yet. Play for a few seconds, then try again"
+  },
+  "barDownload": {
+    "message": "Download"
+  },
+  "barSpeed": {
+    "message": "Playback speed"
+  },
+  "barVolume": {
+    "message": "Volume"
+  },
+  "barLoop": {
+    "message": "Loop"
+  },
+  "barLights": {
+    "message": "Lights off"
+  },
+  "barEnd": {
+    "message": "Jump to end of video"
+  },
+  "noEnd": {
+    "message": "Livestream: no end point"
+  },
+  "barShot": {
+    "message": "Capture current frame"
+  },
+  "noFrame": {
+    "message": "The video has no frame yet"
+  },
+  "shotBlocked": {
+    "message": "Cannot capture: the video blocks frame access"
+  },
+  "shotBlockedDrm": {
+    "message": "Cannot capture: the video blocks frame access (CORS/DRM)"
+  },
+  "shotDone": {
+    "message": "Frame captured"
+  },
+  "barPip": {
+    "message": "Picture-in-picture (PiP)"
+  },
+  "pipFail": {
+    "message": "Could not enable PiP for this video"
+  },
+  "pipUnsupported": {
+    "message": "Firefox does not support PiP through the API: use Ctrl+Shift+] or the Firefox PiP button on the video"
+  },
+  "barCopyLink": {
+    "message": "Copy link"
+  },
+  "linkSource": {
+    "message": "Source link"
+  },
+  "linkSourceNote": {
+    "message": "original file / stream"
+  },
+  "linkPage": {
+    "message": "Page link"
+  },
+  "linkPageNote": {
+    "message": "page containing the source"
+  },
+  "barHide": {
+    "message": "Hide this bar (temporarily)"
+  },
+  "glbCaught": {
+    "message": "GLB model (captured from the page)"
+  },
+  "errNotJson": {
+    "message": "HTTP $P1$ (response is not JSON)",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errApiNoFormat": {
+    "message": "The API returned no formats"
+  },
+  "errInterrupted": {
+    "message": "download interrupted"
+  },
+  "errHlsDrm": {
+    "message": "HLS uses DRM ($P1$), not supported",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errKeyFetch": {
+    "message": "Could not fetch the decryption key (HTTP $P1$)",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "errKeyBad": {
+    "message": "Invalid decryption key"
+  },
+  "errM3u8NoVideo": {
+    "message": "m3u8 has no video stream"
+  },
+  "errM3u8Empty": {
+    "message": "m3u8 is empty"
+  },
+  "errNoAudioTrack": {
+    "message": "The video has no audio track"
+  },
+  "errNoExtract": {
+    "message": "This format does not support audio extraction yet"
+  },
+  "errSubEmpty": {
+    "message": "Subtitles are empty (the site may require a token)"
+  },
+  "errTooBig": {
+    "message": "too large"
+  },
+  "fmtOriginal": {
+    "message": "Original"
+  },
+  "fmtNoAudio": {
+    "message": "no audio"
+  },
+  "fmtMerge": {
+    "message": "merged"
+  },
+  "fmtM3u8": {
+    "message": "m3u8 stream"
+  },
+  "fmtAudioFromVideo": {
+    "message": "Audio from video"
+  },
+  "fmtExtractFrom": {
+    "message": "extracted from $P1$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuCopyClean": {
+    "message": "Copy destination link (cleaned)"
+  },
+  "menuKeep": {
+    "message": "Do not discard this tab"
+  },
+  "menuDsThis": {
+    "message": "Discard this tab (Onipat)"
+  },
+  "menuDsOthers": {
+    "message": "Discard other tabs in this window"
+  },
+  "menuDsRight": {
+    "message": "Discard tabs to the right"
+  },
+  "menuDsLeft": {
+    "message": "Discard tabs to the left"
+  },
+  "menuDsOwins": {
+    "message": "Discard tabs in other windows"
+  },
+  "menuKeepSession": {
+    "message": "For this session"
+  },
+  "menuKeepDomain": {
+    "message": "Add this tab's domain to exclusions"
+  },
+  "menuKeepAllow": {
+    "message": "Allow discarding this tab again"
+  },
+  "menuCopyTab": {
+    "message": "Copy this tab's link"
+  },
+  "toastKeepSession": {
+    "message": "This tab will not be discarded during this session"
+  },
+  "toastKeepAllow": {
+    "message": "Discarding is allowed for this tab again"
+  },
+  "toastKeepDomain": {
+    "message": "Added $P1$ to the never-discard list",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastCopyClean": {
+    "message": "Destination link copied (cleaned)"
+  },
+  "toastTabCopied": {
+    "message": "Tab link copied"
+  },
+  "scanBlocked": {
+    "message": "this page does not allow scanning"
+  },
+  "reloadTitle": {
+    "message": "Reloading…"
+  },
+  "reloadHeading": {
+    "message": "Freeing memory"
+  },
+  "reloadIn1": {
+    "message": "Reloading in"
+  },
+  "reloadIn2": {
+    "message": "seconds"
+  },
+  "reloadNow": {
+    "message": "Reload now"
+  },
+  "o_tab_general": {
+    "message": "General"
+  },
+  "o_tab_media": {
+    "message": "Downloads & media"
+  },
+  "o_tab_block": {
+    "message": "Blocking & cleanup"
+  },
+  "o_tab_copy": {
+    "message": "Right-click & copy"
+  },
+  "o_tab_privacy": {
+    "message": "Privacy & links"
+  },
+  "o_tab_gpu": {
+    "message": "CPU & GPU"
+  },
+  "o_tab_ram": {
+    "message": "RAM & memory"
+  },
+  "o_tab_site": {
+    "message": "Site-specific"
+  },
+  "o_h3_general_1": {
+    "message": "Extension"
+  },
+  "o_h3_general_2": {
+    "message": "Exclusions"
+  },
+  "o_h3_block_1": {
+    "message": "Ads and trackers"
+  },
+  "o_h3_block_2": {
+    "message": "gstatic and web fonts"
+  },
+  "o_h3_block_3": {
+    "message": "Page markup cleanup"
+  },
+  "o_h3_copy_1": {
+    "message": "Unlock blocked areas"
+  },
+  "o_h3_copy_2": {
+    "message": "Scope"
+  },
+  "o_note_copy": {
+    "message": "Off by default because it can break sites with their own menus or shortcuts (e.g. Google Docs). Best used with a list of sites to apply to."
+  },
+  "o_h3_privacy_1": {
+    "message": "Referer"
+  },
+  "o_h3_privacy_2": {
+    "message": "Anti-tracking"
+  },
+  "o_h3_privacy_3": {
+    "message": "URLs and redirects"
+  },
+  "o_h3_gpu_1": {
+    "message": "Canvas and WebGL"
+  },
+  "o_h3_gpu_2": {
+    "message": "Frames and effects"
+  },
+  "o_h3_ram_1": {
+    "message": "Tabs"
+  },
+  "o_h3_ram_2": {
+    "message": "Discard settings"
+  },
+  "o_h3_ram_3": {
+    "message": "Conditions to skip discarding"
+  },
+  "o_h3_ram_4": {
+    "message": "Exceptions and extras"
+  },
+  "o_h3_ram_5": {
+    "message": "Other tab settings"
+  },
+  "o_h3_ram_6": {
+    "message": "Web pages"
+  },
+  "o_h3_ram_7": {
+    "message": "Hidden elements, images and video"
+  },
+  "o_h3_site_1": {
+    "message": "YouTube"
+  },
+  "o_h3_site_2": {
+    "message": "Audio"
+  },
+  "o_h3_site_3": {
+    "message": "AI chat sites"
+  },
+  "o_h3_media_1": {
+    "message": "Media toolbar"
+  },
+  "o_h3_media_2": {
+    "message": "Downloading"
+  },
+  "o_h3_media_3": {
+    "message": "Media scanner"
+  },
+  "o_note_media": {
+    "message": "When a page has no downloadable stream (e.g. YouTube), Onipat sends the page link to <b>gendownload.com</b> to get a download link."
+  },
+  "o_note_media2": {
+    "message": "<b>Alt+F</b>, or right-click the page and choose \"Scan page media (Onipat)\" to list and download images, videos, audio and 3D models. Right-click a media item or link and choose \"Download with Onipat\" for a quick download."
+  },
+  "o_on_t": {
+    "message": "Enable extension"
+  },
+  "o_exclude_t": {
+    "message": "Excluded sites"
+  },
+  "o_exclude_d": {
+    "message": "no feature applies to these domains; one domain per line"
+  },
+  "o_blockAds_t": {
+    "message": "Block ads"
+  },
+  "o_blockAds_d": {
+    "message": "replaced with a successful stub (does not reveal it was blocked); skips YouTube"
+  },
+  "o_blockTrackers_t": {
+    "message": "Block extended trackers/analytics"
+  },
+  "o_blockAntiAB_t": {
+    "message": "Block adblock-detection scripts"
+  },
+  "o_blockAntiAB_d": {
+    "message": "blocks adblock-detection scripts (FuckAdBlock, BlockAdBlock, PageFair...) and emulates Anti-Adblock Killer per site"
+  },
+  "o_aak_t": {
+    "message": "AakList filter for adblock"
+  },
+  "o_aak_d": {
+    "message": "subscribe in uBlock Origin/AdGuard/ABP to complement network blocking"
+  },
+  "o_stubTrackers_t": {
+    "message": "Replace trackers/pixels with light stubs"
+  },
+  "o_stubTrackers_d": {
+    "message": "GA, FB Pixel, Hotjar, Clarity, TikTok..."
+  },
+  "o_stubGTM_t": {
+    "message": "Also replace Google Tag Manager"
+  },
+  "o_stubGTM_d": {
+    "message": "may break some sites"
+  },
+  "o_blockGoogleExtras_t": {
+    "message": "Block auxiliary Google services"
+  },
+  "o_blockGoogleExtras_d": {
+    "message": "account bar iframe, feedback, logging/telemetry; the account bar may disappear"
+  },
+  "o_blockGstatic_t": {
+    "message": "Block gstatic by context"
+  },
+  "o_blockGstatic_d": {
+    "message": "blocks gstatic on every site (including YouTube) except the sites allowed below"
+  },
+  "o_gstaticCtx_t": {
+    "message": "Sites allowed to use gstatic freely"
+  },
+  "o_gstaticCtx_d": {
+    "message": "one domain per line; google.com is always allowed"
+  },
+  "o_gstaticKeep_t": {
+    "message": "gstatic paths always allowed"
+  },
+  "o_gstaticKeep_d": {
+    "message": "one string per entry, separated by spaces (recaptcha, youtube...)"
+  },
+  "o_blockFonts_t": {
+    "message": "Block web font loading (except icon fonts)"
+  },
+  "o_blockFonts_d": {
+    "message": "uses system fonts to reduce RAM/CPU; document sites are skipped automatically (Google Docs, Microsoft 365, Canva, Figma, Notion...)"
+  },
+  "o_fontKeep_t": {
+    "message": "Sites that always load fonts (added to the built-in list)"
+  },
+  "o_fontKeep_d": {
+    "message": "one domain per line; these sites always load fonts"
+  },
+  "o_tidy_t": {
+    "message": "Remove redundant tags in the page"
+  },
+  "o_tidy_d": {
+    "message": "removes JSON-LD, og/twitter meta tags and unneeded preconnect/prefetch links"
+  },
+  "o_tidyScripts_t": {
+    "message": "Clear the text of large inline scripts that already ran"
+  },
+  "o_tidyScripts_d": {
+    "message": "clears the content of inline scripts of 2KB or more after they run; may break some sites"
+  },
+  "o_cssPrune_t": {
+    "message": "Prune unused CSS from memory (experimental)"
+  },
+  "o_cssPrune_d": {
+    "message": "removes CSS rules that match no element after the page loads, restored automatically when needed. Mostly useful on pages with thousands of rules"
+  },
+  "o_cssVarPrune_t": {
+    "message": "Remove unused CSS variables (custom properties) (experimental)"
+  },
+  "o_cssVarPrune_d": {
+    "message": "removes CSS variables that nothing references, restored automatically when the page reads or uses variables"
+  },
+  "o_noSW_t": {
+    "message": "Block Service Worker registration"
+  },
+  "o_noSW_d": {
+    "message": "reduces background processes and caches; PWA offline/push stops working. Workers registered earlier remain"
+  },
+  "o_unRight_t": {
+    "message": "Allow right-click in blocked areas"
+  },
+  "o_unRight_d": {
+    "message": "blocks scripts that disable right-click; the page's own menu will not appear, the Firefox menu works normally"
+  },
+  "o_unSelect_t": {
+    "message": "Allow text selection and copying"
+  },
+  "o_unSelect_d": {
+    "message": "forces text selection to work; blocks the page's selectstart/copy/cut/dragstart events"
+  },
+  "o_unKeys_t": {
+    "message": "Allow blocked shortcuts"
+  },
+  "o_unKeys_d": {
+    "message": "Ctrl+C/X/A/U/S/P, F12, Ctrl+Shift+I/J/C; not applied while typing in input fields"
+  },
+  "o_unOnly_t": {
+    "message": "Apply only to these sites"
+  },
+  "o_unOnly_d": {
+    "message": "empty = all sites (except the exclusion list); one domain per line"
+  },
+  "o_referer_t": {
+    "message": "Block Referer"
+  },
+  "o_referer_d": {
+    "message": "\"Smart\": not sent across sites, resources get the origin only; document.referrer is hidden too"
+  },
+  "o_referKeep_t": {
+    "message": "Domains that keep Referer"
+  },
+  "o_referKeep_d": {
+    "message": "sites with anti-hotlink/embed checks that need Referer (e.g. youtube.com, pximg.net)"
+  },
+  "o_webrtc_t": {
+    "message": "WebRTC IP leak protection"
+  },
+  "o_webrtc_d": {
+    "message": "\"Hide local IP\" keeps video calls working; \"Disable entirely\" blocks all WebRTC"
+  },
+  "o_canvasNoise_t": {
+    "message": "Canvas fingerprint noise"
+  },
+  "o_canvasNoise_d": {
+    "message": "very light noise when reading back a small canvas with drawn text"
+  },
+  "o_fontSpoof_t": {
+    "message": "Spoof the installed font list"
+  },
+  "o_fontSpoof_d": {
+    "message": "scripts only see the fonts in the list below and the page's web fonts"
+  },
+  "o_fontAllow_t": {
+    "message": "Allowed fonts (comma-separated)"
+  },
+  "o_fontAllow_d": {
+    "message": "other installed fonts are hidden"
+  },
+  "o_hideDR_t": {
+    "message": "Hide Dark Reader traces from page scripts"
+  },
+  "o_hideDR_d": {
+    "message": "hides darkreader meta/style/attributes and variables from page scripts"
+  },
+  "o_cleanUrl_t": {
+    "message": "Remove tracking parameters from URLs"
+  },
+  "o_cleanUrl_d": {
+    "message": "utm_*, fbclid, gclid, igshid, si (YouTube), ref_src, spm, Amazon /ref=..."
+  },
+  "o_cleanExtra_t": {
+    "message": "Extra parameters to remove"
+  },
+  "o_cleanExtra_d": {
+    "message": "parameter names, separated by spaces or commas"
+  },
+  "o_skipRedirect_t": {
+    "message": "Skip intermediate redirect pages"
+  },
+  "o_skipRedirect_d": {
+    "message": "Google, Facebook, YouTube, Reddit, Steam, LinkedIn, Bing, DuckDuckGo..."
+  },
+  "o_skipRedirectGeneric_t": {
+    "message": "Skip redirects by generic pattern"
+  },
+  "o_skipRedirectGeneric_d": {
+    "message": "paths like /out, /redirect, /away?url=... leading to another domain"
+  },
+  "o_skipInterstitial_t": {
+    "message": "Speed up interstitial pages that hide the target URL"
+  },
+  "o_skipInterstitial_d": {
+    "message": "interstitial pages like /goto, /out, /away: finds the target URL and jumps straight to it"
+  },
+  "o_hideCanvas_t": {
+    "message": "Skip drawing hidden canvases"
+  },
+  "o_hideCanvas_d": {
+    "message": "display:none, opacity 0, zero size"
+  },
+  "o_offscreen_t": {
+    "message": "Skip drawing off-screen canvases too"
+  },
+  "o_offscreen_d": {
+    "message": "saves more, but may flash blank briefly when scrolled into view"
+  },
+  "o_glLow_t": {
+    "message": "Power-saving WebGL"
+  },
+  "o_glLow_d": {
+    "message": "antialias off + low-power GPU"
+  },
+  "o_dpr_t": {
+    "message": "Limit devicePixelRatio"
+  },
+  "o_dpr_d": {
+    "message": "fewer canvas pixels"
+  },
+  "o_textCache_t": {
+    "message": "Cache measureText"
+  },
+  "o_textCache_d": {
+    "message": "less recalculation on sites that lay out text on canvas; cache clears when fonts finish loading"
+  },
+  "o_opaqueHosts_t": {
+    "message": "Opaque canvas (alpha:false) for these domains"
+  },
+  "o_opaqueHosts_d": {
+    "message": "faster text drawing but transparent backgrounds turn black; only for sites that paint their own background, e.g. docs.google.com"
+  },
+  "o_fps_t": {
+    "message": "Limit animation FPS (rAF)"
+  },
+  "o_idleFps_t": {
+    "message": "FPS when idle or unfocused"
+  },
+  "o_idleFps_d": {
+    "message": "lowers FPS after 3 seconds of inactivity or when unfocused; skipped while video plays and on YouTube"
+  },
+  "o_noAnim_t": {
+    "message": "Disable CSS animations/transitions"
+  },
+  "o_lightFx_t": {
+    "message": "Reduce GPU effects"
+  },
+  "o_lightFx_d": {
+    "message": "turns off backdrop-filter and will-change (fewer layers, less RAM/GPU)"
+  },
+  "o_passive_t": {
+    "message": "Scroll/touch listeners passive by default"
+  },
+  "o_passive_d": {
+    "message": "smoother scrolling; may break maps, zoom, carousels that use preventDefault"
+  },
+  "o_cvAuto_t": {
+    "message": "content-visibility for article/listitem"
+  },
+  "o_cvAuto_d": {
+    "message": "aggressive: may clip dropdown menus inside cards"
+  },
+  "o_discardMin_t": {
+    "message": "Discard background tabs after (minutes)"
+  },
+  "o_discardMin_d": {
+    "message": "0 = off; skips pinned/audible tabs"
+  },
+  "o_dsMinTabs_t": {
+    "message": "Only discard when background tabs exceed"
+  },
+  "o_dsMinTabs_d": {
+    "message": "0 = always discard once a tab passes the time limit above"
+  },
+  "o_dsMaxCheck_t": {
+    "message": "Max tabs to check per sweep"
+  },
+  "o_dsMaxCheck_d": {
+    "message": "sweeps every minute, oldest tabs first; 0 = no limit"
+  },
+  "o_dsJobs_t": {
+    "message": "Simultaneous discard jobs"
+  },
+  "o_dsJobs_d": {
+    "message": "discards in batches to avoid lag"
+  },
+  "o_dsOnly_t": {
+    "message": "Only discard the following domains"
+  },
+  "o_dsOnlyList_t": {
+    "message": "Domain list"
+  },
+  "o_dsOnlyList_d": {
+    "message": "one domain per line (subdomains included), or a regex like /pattern/ matched against the URL"
+  },
+  "o_dsPinned_t": {
+    "message": "Also discard pinned tabs"
+  },
+  "o_dsPinned_d": {
+    "message": "applies to automatic discarding and the context menu"
+  },
+  "o_dsStartup_t": {
+    "message": "Discard all unpinned tabs on browser startup"
+  },
+  "o_dsStartupPinned_t": {
+    "message": "Also discard pinned tabs on browser startup"
+  },
+  "o_dsIdleOnly_t": {
+    "message": "Only discard when the computer is idle"
+  },
+  "o_dsIdleMin_t": {
+    "message": "Inactivity time to count as idle (minutes)"
+  },
+  "o_dsIdleMin_d": {
+    "message": "minimum 15 seconds"
+  },
+  "o_dsKeepAudible_t": {
+    "message": "Do not discard tabs playing audio"
+  },
+  "o_dsKeepPaused_t": {
+    "message": "Do not discard tabs with a paused media player"
+  },
+  "o_dsKeepPaused_d": {
+    "message": "video/audio that was played partway and then paused"
+  },
+  "o_dsKeepForm_t": {
+    "message": "Do not discard tabs with unsubmitted form input"
+  },
+  "o_dsKeepForm_d": {
+    "message": "input fields, textareas, editors changed from their initial state"
+  },
+  "o_dsKeepNotif_t": {
+    "message": "Do not discard tabs that can show notifications"
+  },
+  "o_dsKeepNotif_d": {
+    "message": "sites granted notification permission"
+  },
+  "o_dsKeepOffline_t": {
+    "message": "Do not discard when offline"
+  },
+  "o_dsExcept_t": {
+    "message": "Tabs matching these domains/regex are never discarded"
+  },
+  "o_dsExcept_d": {
+    "message": "one domain per line, or a regex like /pattern/ matched against the URL"
+  },
+  "o_dsNow_t": {
+    "message": "Discard these hostnames immediately when the tab becomes inactive"
+  },
+  "o_dsNow_d": {
+    "message": "one hostname per line; the conditions above still apply"
+  },
+  "o_dsMenuTab_t": {
+    "message": "Show discard items in the tab context menu"
+  },
+  "o_dsMenuTab_d": {
+    "message": "discard this tab, other tabs, tabs to the right/left, other windows; copy tab link"
+  },
+  "o_dsZzz_t": {
+    "message": "Rename discarded tabs to \"Zzz title\""
+  },
+  "o_dsZzz_d": {
+    "message": "to tell which tabs are discarded; the title returns to normal when the tab is reopened"
+  },
+  "o_mediaDiscardMin_t": {
+    "message": "While a tab is playing audio: discard background tabs after (minutes)"
+  },
+  "o_mediaDiscardMin_d": {
+    "message": "0 = off; frees CPU/RAM for the playing tab; skips pinned tabs"
+  },
+  "o_superReload_t": {
+    "message": "Super reload"
+  },
+  "o_superReload_d": {
+    "message": "On reload, switches briefly to a blank extension page to free memory, then reloads the same URL and restores the scroll position. Skipped for pages open less than 8 seconds; form data is not kept."
+  },
+  "o_superReloadDelay_t": {
+    "message": "Super reload: wait time (seconds)"
+  },
+  "o_superReloadDelay_d": {
+    "message": "from 1 to 30"
+  },
+  "o_recycle_t": {
+    "message": "Recycle the page after N SPA route changes"
+  },
+  "o_recycle_d": {
+    "message": "0 = off; reloads the real page after N route changes to free memory. Skipped while media plays or while typing, and on YouTube"
+  },
+  "o_bgTimers_t": {
+    "message": "Throttle setInterval in hidden tabs (ms)"
+  },
+  "o_bgTimers_d": {
+    "message": "stretches intervals shorter than this in hidden tabs; skipped while media plays or in video calls"
+  },
+  "o_minTimer_t": {
+    "message": "Clamp setInterval < 16ms up to 16ms"
+  },
+  "o_minTimer_d": {
+    "message": "stops overly dense polling loops"
+  },
+  "o_muteConsole_t": {
+    "message": "Silence the page's console.log"
+  },
+  "o_muteConsole_d": {
+    "message": "reduces CPU/RAM when a site logs heavily; warn/error are kept. Not recommended while debugging"
+  },
+  "o_skipHidden_t": {
+    "message": "Skip non-displayed elements"
+  },
+  "o_skipHidden_d": {
+    "message": "defers loading of hidden (display:none) images/videos until shown; not applied to audio"
+  },
+  "o_skipHiddenFrames_t": {
+    "message": "Apply to hidden iframes too"
+  },
+  "o_skipHiddenFrames_d": {
+    "message": "hidden iframes stay at about:blank until shown; may break login/payment iframes"
+  },
+  "o_lazy_t": {
+    "message": "Lazy-load images/iframes + async decode"
+  },
+  "o_imgWidth_t": {
+    "message": "Fixed image width (px)"
+  },
+  "o_imgWidth_d": {
+    "message": "picks the nearest srcset candidate, 0 = off"
+  },
+  "o_pauseVideo_t": {
+    "message": "Pause background videos outside the viewport"
+  },
+  "o_pauseVideo_d": {
+    "message": "only muted + loop/autoplay videos"
+  },
+  "o_ytH264_t": {
+    "message": "Force H.264 (block VP9/AV1)"
+  },
+  "o_ytH264_d": {
+    "message": "up to 1080p, uses hardware decoding"
+  },
+  "o_ytFacade_t": {
+    "message": "Unplayed YouTube embeds: replace with a thumbnail"
+  },
+  "o_ytFacade_d": {
+    "message": "unplayed YouTube iframes show only a cover image and load the player on click; sites that control the player through the API may break"
+  },
+  "o_ytAdaptive_t": {
+    "message": "YouTube lowers quality on dropped frames"
+  },
+  "o_ytAdaptive_d": {
+    "message": "lowers quality one step when over 15% of frames drop within 6 seconds (never below 480p)"
+  },
+  "o_ytNoAmbient_t": {
+    "message": "Disable Ambient mode (Cinematic)"
+  },
+  "o_ytNoAmbient_d": {
+    "message": "hides the light effect around the video, which constantly uses CPU/GPU/RAM"
+  },
+  "o_ytNonstop_t": {
+    "message": "YouTube nonstop"
+  },
+  "o_ytNonstop_d": {
+    "message": "automatically confirms \"Continue watching?\" and keeps YouTube from pausing when idle (YouTube Music too)"
+  },
+  "o_ytCapFix_t": {
+    "message": "Auto-reset captions when bloated/laggy"
+  },
+  "o_ytCapFix_d": {
+    "message": "toggles captions off and on when the caption DOM grows too large, and lightens caption CSS"
+  },
+  "o_ytCapNodes_t": {
+    "message": "Caption node threshold"
+  },
+  "o_ytCapNodes_d": {
+    "message": "default 150; lower it if it still lags"
+  },
+  "o_ytCapEvery_t": {
+    "message": "Periodic reset (minutes)"
+  },
+  "o_ytCapEvery_d": {
+    "message": "0 = reset only when over the threshold"
+  },
+  "o_audioBuf_t": {
+    "message": "Larger audio buffer (Web Audio)"
+  },
+  "o_audioBuf_d": {
+    "message": "increases the Web Audio buffer to reduce crackling/stutter at the cost of latency (not suited to games or DAWs)"
+  },
+  "o_chatOpt_t": {
+    "message": "content-visibility for old messages"
+  },
+  "o_chatOpt_d": {
+    "message": "less input lag in long chats"
+  },
+  "o_wsBatch_t": {
+    "message": "Batch WebSocket messages (ms)"
+  },
+  "o_wsBatch_d": {
+    "message": "fewer renders while streaming; 0 = off"
+  },
+  "o_mediaBar_t": {
+    "message": "Show the toolbar when hovering media"
+  },
+  "o_mediaBar_d": {
+    "message": "Images: download, copy link. Video/audio: download (choose quality, subtitles), speed, volume (up to 200%), loop, PiP, copy link. 3D models: download GLB. The X button hides the bar temporarily."
+  },
+  "o_mediaMinSize_t": {
+    "message": "Minimum size to show the bar (px)"
+  },
+  "o_mediaMinSize_d": {
+    "message": "ignores small images such as icons"
+  },
+  "o_dlFolder_t": {
+    "message": "Save folder (inside Downloads)"
+  },
+  "o_dlFolder_d": {
+    "message": "empty = save straight into Downloads"
+  },
+  "o_dlSaveAs_t": {
+    "message": "Ask where to save every time"
+  },
+  "o_opt_off": {
+    "message": "Off"
+  },
+  "o_opt_referer_smart": {
+    "message": "Smart"
+  },
+  "o_opt_referer_none": {
+    "message": "Remove when cross-site"
+  },
+  "o_opt_referer_all": {
+    "message": "Remove entirely"
+  },
+  "o_opt_webrtc_off": {
+    "message": "Default"
+  },
+  "o_opt_webrtc_public": {
+    "message": "Hide local IP"
+  },
+  "o_opt_webrtc_proxy": {
+    "message": "Proxy/VPN only"
+  },
+  "o_opt_webrtc_kill": {
+    "message": "Disable entirely"
+  },
+  "o_btn_aak": {
+    "message": "Subscribe to AakList filter"
+  },
+  "o_ph_q": {
+    "message": "Search settings..."
+  },
+  "o_ph_exclude": {
+    "message": "e.g. example.com"
+  },
+  "o_ph_unOnly": {
+    "message": "e.g. example.com"
+  },
+  "o_ph_dsOnlyList": {
+    "message": "e.g. facebook.com"
+  },
+  "o_ph_dsExcept": {
+    "message": "e.g. mail.google.com"
+  },
+  "o_tab_about": {
+    "message": "About"
+  },
+  "o_about_author": {
+    "message": "Author"
+  },
+  "o_about_repo": {
+    "message": "Repository"
+  },
+  "actionTitle": {
+    "message": "Onipat - Settings"
+  },
+  "filterMinSize": {
+    "message": "Minimum size (px)"
+  },
+  "filterMinHint": {
+    "message": "Hides images whose longest side is smaller than this (helps skip icons)"
+  },
+  "filterAllColors": {
+    "message": "All colors"
+  },
+  "filterSrcAll": {
+    "message": "All sources"
+  },
+  "filterSrcSame": {
+    "message": "Same origin only"
+  },
+  "filterSrcDiff": {
+    "message": "Different origin only"
+  },
+  "filterAnalyzing": {
+    "message": "Analyzing images $P1$/$P2$...",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "filterCount": {
+    "message": "$P1$ / $P2$ images",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "o_about_license": {
+    "message": "License"
+  },
+  "o_about_license_v": {
+    "message": "open-source license"
+  },
+  "col_black": {
+    "message": "Black"
+  },
+  "col_dgray": {
+    "message": "Dark gray"
+  },
+  "col_gray": {
+    "message": "Gray"
+  },
+  "col_lgray": {
+    "message": "Light gray"
+  },
+  "col_white": {
+    "message": "White"
+  },
+  "col_red": {
+    "message": "Red"
+  },
+  "col_orange": {
+    "message": "Orange"
+  },
+  "col_yellow": {
+    "message": "Yellow"
+  },
+  "col_lime": {
+    "message": "Lime"
+  },
+  "col_green": {
+    "message": "Green"
+  },
+  "col_teal": {
+    "message": "Teal"
+  },
+  "col_cyan": {
+    "message": "Cyan"
+  },
+  "col_blue": {
+    "message": "Blue"
+  },
+  "col_purple": {
+    "message": "Purple"
+  },
+  "col_pink": {
+    "message": "Pink"
+  },
+  "col_brown": {
+    "message": "Brown"
+  },
+  "o_lang_t": {
+    "message": "Language"
+  },
+  "o_lang_d": {
+    "message": "applies to settings, menus and messages; the extension name follows the browser language"
+  },
+  "o_lang_auto": {
+    "message": "Automatic"
+  },
+  "o_about_follow": {
+    "message": "Follow me on"
+  },
+  "o_tab_backup": {
+    "message": "Backup & restore"
+  },
+  "o_h3_backup_1": {
+    "message": "Backup"
+  },
+  "o_h3_backup_2": {
+    "message": "Restore"
+  },
+  "o_h3_backup_3": {
+    "message": "Reset"
+  },
+  "o_bk_export_t": {
+    "message": "Export settings"
+  },
+  "o_bk_export_d": {
+    "message": "saves all current settings to a JSON file"
+  },
+  "o_bk_export_btn": {
+    "message": "Export file"
+  },
+  "o_bk_import_t": {
+    "message": "Import settings"
+  },
+  "o_bk_import_d": {
+    "message": "choose a JSON file exported earlier; only valid entries are applied, the rest stay unchanged"
+  },
+  "o_bk_import_btn": {
+    "message": "Choose file..."
+  },
+  "o_bk_reset_t": {
+    "message": "Reset to defaults"
+  },
+  "o_bk_reset_d": {
+    "message": "removes all changes and restores the original settings"
+  },
+  "o_bk_reset_btn": {
+    "message": "Reset"
+  },
+  "bkExported": {
+    "message": "Settings exported"
+  },
+  "bkImported": {
+    "message": "Restored $P1$ settings",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bkInvalid": {
+    "message": "Invalid file"
+  },
+  "bkResetConfirm": {
+    "message": "Reset all settings to defaults?"
+  },
+  "o_about_credits": {
+    "message": "Credits"
+  },
+  "o_about_aak_d": {
+    "message": "by Reek, the basis for the adblock-detection blocking"
+  },
+  "o_about_gd_d": {
+    "message": "download-link API developed by Cường Nv, shared on J2TEAM Launch"
+  },
+  "o_h3_site_4": {
+    "message": "Search engines & AI"
+  },
+  "m3dBusy": {
+    "message": "Exporting 3D scene to GLB..."
+  },
+  "m3dDone": {
+    "message": "Saved GLB"
+  },
+  "m3dEmpty": {
+    "message": "Could not export the scene. Wait for the model to finish loading and retry (reload the page if needed)."
+  },
+  "m3dScene": {
+    "message": "3D scene (GLB)"
+  },
+  "o_classicSearch_t": {
+    "message": "Classic search"
+  },
+  "o_classicSearch_d": {
+    "message": "always search without AI on Google (adds udm=14) and Bing (adds -ai to the query); Google Images/Video/News tabs are left alone"
+  },
+  "o_searchNewTab_t": {
+    "message": "Open result links in a new tab"
+  },
+  "o_searchNewTab_d": {
+    "message": "on Google and Bing, links that leave the search tool always open in a new tab; links inside the same tool (next page, Images tab...) stay in the tab"
   }
 }
