@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font:
+    13px system-ui,
+    sans-serif;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  background: var(--bg3);
+  border-bottom: 1px solid var(--bd);
+}
+h1 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 14px;
+  color: var(--ac);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--inp);
+  color: var(--fg);
+  font: inherit;
+  cursor: pointer;
+}
+button:hover {
+  background: var(--bd2);
+}
+button.pri {
+  background: #ff9f1c;
+  color: #1b1206;
+  font-weight: 600;
+}
+button.pri:hover {
+  background: var(--ac);
+}
+button svg {
+  flex: none;
+}
+#stage {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  background: var(--bg2);
+}
+#stage.drag {
+  cursor: grabbing;
+}
+#stage.checker {
+  background-color: #b5b5b5;
+  background-image:
+    linear-gradient(
+      45deg,
+      #9a9a9a 25%,
+      transparent 25%,
+      transparent 75%,
+      #9a9a9a 75%
+    ),
+    linear-gradient(
+      45deg,
+      #9a9a9a 25%,
+      transparent 25%,
+      transparent 75%,
+      #9a9a9a 75%
+    );
+  background-size: 20px 20px;
+  background-position:
+    0 0,
+    10px 10px;
+}
+#img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  max-width: none;
+  transform-origin: 50% 50%;
+  user-select: none;
+  -webkit-user-drag: none;
+  display: none;
+}
+#msg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--mut2);
+  pointer-events: none;
+}
+#tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 6px 10px;
+  background: var(--bg3);
+  border-top: 1px solid var(--bd);
+}
+#pct {
+  min-width: 50px;
+  text-align: center;
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+.sep {
+  width: 1px;
+  height: 18px;
+  margin: 0 6px;
+  background: var(--bd2);
+}
+#status {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 5px 10px;
+  background: var(--bg2);
+  border-top: 1px solid var(--bd);
+  color: var(--mut2);
+  font-size: 11px;
+}
+#src {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#meta {
+  flex: none;
+  white-space: nowrap;
+}

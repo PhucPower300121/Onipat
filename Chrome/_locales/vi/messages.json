@@ -381,9 +381,6 @@
   "o_h3_general_1": {
     "message": "Tiện ích"
   },
-  "o_h3_general_2": {
-    "message": "Loại trừ"
-  },
   "o_h3_block_1": {
     "message": "Quảng cáo và tracker"
   },
@@ -465,12 +462,6 @@
   "o_on_t": {
     "message": "Bật tiện ích"
   },
-  "o_exclude_t": {
-    "message": "Web loại trừ"
-  },
-  "o_exclude_d": {
-    "message": "mọi tính năng không áp dụng cho các domain này; mỗi domain 1 dòng"
-  },
   "o_blockAds_t": {
     "message": "Chặn quảng cáo"
   },
@@ -490,7 +481,7 @@
     "message": "Filter AakList cho adblock"
   },
   "o_aak_d": {
-    "message": "đăng ký vào uBlock Origin/AdGuard/ABP để bổ trợ chặn theo mạng"
+    "message": "sao chép liên kết rồi dán vào mục filter tuỳ chỉnh của uBlock Origin/AdGuard/ABP để bổ trợ chặn theo mạng"
   },
   "o_stubTrackers_t": {
     "message": "Thay tracker/pixel bằng stub nhẹ"
@@ -514,31 +505,13 @@
     "message": "Chặn gstatic theo ngữ cảnh"
   },
   "o_blockGstatic_d": {
-    "message": "chặn gstatic trên mọi web (kể cả YouTube) trừ các web được cho phép bên dưới"
-  },
-  "o_gstaticCtx_t": {
-    "message": "Web được cho phép dùng gstatic thoải mái"
-  },
-  "o_gstaticCtx_d": {
-    "message": "mỗi domain 1 dòng; google.com luôn được cho phép"
-  },
-  "o_gstaticKeep_t": {
-    "message": "Đường dẫn gstatic luôn cho qua"
-  },
-  "o_gstaticKeep_d": {
-    "message": "mỗi mục 1 chuỗi, cách nhau khoảng trắng (recaptcha, youtube...)"
+    "message": "chặn gstatic trên mọi web (kể cả YouTube) trừ các web được loại trừ khỏi nhóm gstatic ở mục Loại trừ; luôn cho qua Gemini và reCAPTCHA"
   },
   "o_blockFonts_t": {
     "message": "Chặn tải font web (trừ font icon)"
   },
   "o_blockFonts_d": {
     "message": "dùng font hệ thống để giảm RAM/CPU; tự bỏ qua web tài liệu (Google Docs, Microsoft 365, Canva, Figma, Notion...)"
-  },
-  "o_fontKeep_t": {
-    "message": "Web luôn tải font (thêm vào danh sách có sẵn)"
-  },
-  "o_fontKeep_d": {
-    "message": "mỗi domain 1 dòng; các web này luôn được tải font"
   },
   "o_tidy_t": {
     "message": "Bỏ thẻ thừa trong trang"
@@ -588,23 +561,11 @@
   "o_unKeys_d": {
     "message": "Ctrl+C/X/A/U/S/P, F12, Ctrl+Shift+I/J/C; không áp dụng khi đang gõ trong ô nhập liệu"
   },
-  "o_unOnly_t": {
-    "message": "Chỉ áp dụng cho các web sau"
-  },
-  "o_unOnly_d": {
-    "message": "để trống = mọi web (trừ danh sách loại trừ); mỗi domain 1 dòng"
-  },
   "o_referer_t": {
     "message": "Chặn Referer"
   },
   "o_referer_d": {
     "message": "\"Thông minh\": khác site thì không gửi, tài nguyên chỉ gửi origin; document.referrer cũng bị ẩn"
-  },
-  "o_referKeep_t": {
-    "message": "Domain giữ nguyên Referer"
-  },
-  "o_referKeep_d": {
-    "message": "web chống hotlink/embed cần Referer (vd youtube.com, pximg.net)"
   },
   "o_webrtc_t": {
     "message": "WebRTC chống lộ IP"
@@ -756,15 +717,6 @@
   "o_dsJobs_d": {
     "message": "discard theo lô để tránh giật máy"
   },
-  "o_dsOnly_t": {
-    "message": "Chỉ discard các domain sau"
-  },
-  "o_dsOnlyList_t": {
-    "message": "Danh sách domain"
-  },
-  "o_dsOnlyList_d": {
-    "message": "mỗi domain 1 dòng (gồm subdomain), hoặc regex dạng /mẫu/ so với URL"
-  },
   "o_dsPinned_t": {
     "message": "Discard cả tab đã ghim"
   },
@@ -809,12 +761,6 @@
   },
   "o_dsKeepOffline_t": {
     "message": "Không discard khi mất kết nối mạng"
-  },
-  "o_dsExcept_t": {
-    "message": "Tab khớp domain/regex sau sẽ không bị discard"
-  },
-  "o_dsExcept_d": {
-    "message": "mỗi domain 1 dòng, hoặc regex dạng /mẫu/ so với URL"
   },
   "o_dsNow_t": {
     "message": "Discard ngay các hostname này khi tab không còn hoạt động"
@@ -1014,23 +960,8 @@
   "o_opt_webrtc_kill": {
     "message": "Tắt hẳn"
   },
-  "o_btn_aak": {
-    "message": "Đăng ký filter AakList"
-  },
   "o_ph_q": {
     "message": "Tìm cài đặt..."
-  },
-  "o_ph_exclude": {
-    "message": "vd: example.com"
-  },
-  "o_ph_unOnly": {
-    "message": "vd: example.com"
-  },
-  "o_ph_dsOnlyList": {
-    "message": "vd: facebook.com"
-  },
-  "o_ph_dsExcept": {
-    "message": "vd: mail.google.com"
   },
   "o_tab_about": {
     "message": "Giới thiệu"
@@ -1241,5 +1172,426 @@
   },
   "o_searchNewTab_d": {
     "message": "trên Google và Bing, liên kết ra ngoài công cụ tìm kiếm luôn mở trong tab mới; liên kết trong cùng công cụ (trang tiếp, tab Ảnh...) giữ nguyên tab"
+  },
+  "o_h3_preset": {
+    "message": "Cấu hình nhanh"
+  },
+  "o_preset_t": {
+    "message": "Mức cấu hình"
+  },
+  "o_preset_d": {
+    "message": "áp dụng nhanh một bộ cài đặt có sẵn, không đổi danh sách web, ngôn ngữ và thư mục tải"
+  },
+  "o_preset_light": {
+    "message": "Nhẹ & an toàn"
+  },
+  "o_preset_balanced": {
+    "message": "Cân bằng (mặc định)"
+  },
+  "o_preset_max": {
+    "message": "Tiết kiệm tối đa"
+  },
+  "o_preset_confirm": {
+    "message": "Áp dụng cấu hình này? Các tuỳ chọn tính năng sẽ bị thay đổi."
+  },
+  "o_h3_rules": {
+    "message": "Loại trừ"
+  },
+  "o_rules_t": {
+    "message": "Web loại trừ"
+  },
+  "o_rules_d": {
+    "message": "thêm web rồi chọn các tính năng không áp dụng cho web đó, hoặc loại trừ hoàn toàn"
+  },
+  "o_rules_ph": {
+    "message": "vd: example.com"
+  },
+  "o_rules_add": {
+    "message": "Thêm"
+  },
+  "o_rules_all": {
+    "message": "Tất cả"
+  },
+  "o_rules_empty": {
+    "message": "Chưa có quy tắc nào."
+  },
+  "grp_media": {
+    "message": "Thanh media"
+  },
+  "grp_block": {
+    "message": "Chặn quảng cáo"
+  },
+  "grp_fonts": {
+    "message": "Font"
+  },
+  "grp_referer": {
+    "message": "Referer"
+  },
+  "grp_privacy": {
+    "message": "Riêng tư"
+  },
+  "grp_links": {
+    "message": "Liên kết"
+  },
+  "grp_perf": {
+    "message": "Hiệu năng"
+  },
+  "grp_copy": {
+    "message": "Mở khoá chuột phải"
+  },
+  "grp_yt": {
+    "message": "YouTube"
+  },
+  "grp_tabs": {
+    "message": "Discard tab"
+  },
+  "o_aak_copy": {
+    "message": "Sao chép liên kết filter"
+  },
+  "aak_copied": {
+    "message": "Đã sao chép liên kết filter"
+  },
+  "barZoom": {
+    "message": "Xem ảnh (phóng to/thu nhỏ)"
+  },
+  "vwView": {
+    "message": "Xem ảnh"
+  },
+  "vwFit": {
+    "message": "Vừa khung"
+  },
+  "vwZoomIn": {
+    "message": "Phóng to (+)"
+  },
+  "vwZoomOut": {
+    "message": "Thu nhỏ (−)"
+  },
+  "vwActual": {
+    "message": "Kích thước thật (1)"
+  },
+  "vwRotate": {
+    "message": "Xoay (R)"
+  },
+  "vwOpenTab": {
+    "message": "Mở trong tab mới"
+  },
+  "vwErr": {
+    "message": "Không tải được ảnh"
+  },
+  "menuExclude": {
+    "message": "Loại trừ web này"
+  },
+  "menuExAll": {
+    "message": "Tất cả tính năng"
+  },
+  "menuReader": {
+    "message": "Chế độ đọc"
+  },
+  "cmdReader": {
+    "message": "Mở chế độ đọc Onipat"
+  },
+  "rdTitle": {
+    "message": "Chế độ đọc"
+  },
+  "rdEmpty": {
+    "message": "Không tìm thấy nội dung bài viết trên trang này"
+  },
+  "rdBlocked": {
+    "message": "Trang này không cho phép đọc"
+  },
+  "rdTheme": {
+    "message": "Giao diện"
+  },
+  "rdSize": {
+    "message": "Cỡ chữ"
+  },
+  "rdFont": {
+    "message": "Font chữ"
+  },
+  "rdOrig": {
+    "message": "Mở trang gốc"
+  },
+  "rdThemeLight": {
+    "message": "Sáng"
+  },
+  "rdThemeSepia": {
+    "message": "Giấy"
+  },
+  "rdThemeDim": {
+    "message": "Xám"
+  },
+  "rdThemeDark": {
+    "message": "Tối"
+  },
+  "rdFontSans": {
+    "message": "Không chân"
+  },
+  "rdFontSerif": {
+    "message": "Có chân"
+  },
+  "rdFontMono": {
+    "message": "Đơn cách"
+  },
+  "rdFontEasy": {
+    "message": "Dễ đọc"
+  },
+  "vwFlipH": {
+    "message": "Lật ngang"
+  },
+  "vwFlipV": {
+    "message": "Lật dọc"
+  },
+  "vwRotL": {
+    "message": "Xoay trái"
+  },
+  "vwRotR": {
+    "message": "Xoay phải"
+  },
+  "vwSource": {
+    "message": "Nguồn"
+  },
+  "vwCopied": {
+    "message": "Đã sao chép"
+  },
+  "vwGray": {
+    "message": "Thang xám"
+  },
+  "vwAlpha": {
+    "message": "trong suốt"
+  },
+  "vwDelete": {
+    "message": "Xoá"
+  },
+  "toastExAdd": {
+    "message": "Đã loại trừ $P1$ khỏi: $P2$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toastExDel": {
+    "message": "Đã bỏ loại trừ $P1$ khỏi: $P2$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "o_blockOneTap_t": {
+    "message": "Chặn popup đăng nhập Google"
+  },
+  "o_blockOneTap_d": {
+    "message": "tắt lời nhắc \"Đăng nhập bằng Google / Tiếp tục với tên…\" tự hiện ở góc trang; nút đăng nhập Google vẫn dùng được"
+  },
+  "o_h3_look_1": {
+    "message": "Chế độ hiển thị"
+  },
+  "o_look_mode_t": {
+    "message": "Sáng hoặc tối"
+  },
+  "o_look_mode_d": {
+    "message": "áp dụng cho trang cài đặt, trình quét và trình xem ảnh"
+  },
+  "o_theme_light": {
+    "message": "Sáng"
+  },
+  "o_theme_dark": {
+    "message": "Tối"
+  },
+  "o_h3_look_2": {
+    "message": "Biểu tượng tiện ích"
+  },
+  "o_icon_t": {
+    "message": "Kiểu biểu tượng"
+  },
+  "o_icon_d": {
+    "message": "hiển thị trên thanh công cụ trình duyệt"
+  },
+  "o_icon_default": {
+    "message": "Mặc định"
+  },
+  "o_icon_mono": {
+    "message": "Đơn màu"
+  },
+  "o_icon_inverse": {
+    "message": "Nghịch đảo"
+  },
+  "o_icon_legacy": {
+    "message": "Legacy"
+  },
+  "o_tab_look": {
+    "message": "Giao diện & cá nhân hóa"
+  },
+  "o_tab_tools": {
+    "message": "Công cụ tiện ích"
+  },
+  "o_h3_tools_1": {
+    "message": "Chế độ đọc"
+  },
+  "o_h3_tools_2": {
+    "message": "Xem ảnh"
+  },
+  "o_readerMenu_t": {
+    "message": "Mục Chế độ đọc trong menu chuột phải"
+  },
+  "o_readerMenu_d": {
+    "message": "phím tắt Alt+R vẫn dùng được; đổi phím trong cài đặt phím tắt của trình duyệt"
+  },
+  "o_readerTheme_t": {
+    "message": "Giao diện mặc định"
+  },
+  "o_readerFont_t": {
+    "message": "Font chữ mặc định"
+  },
+  "o_readerSize_t": {
+    "message": "Cỡ chữ mặc định"
+  },
+  "o_readerWidth_t": {
+    "message": "Độ rộng cột chữ"
+  },
+  "o_w_narrow": {
+    "message": "Hẹp"
+  },
+  "o_w_medium": {
+    "message": "Vừa"
+  },
+  "o_w_wide": {
+    "message": "Rộng"
+  },
+  "o_readerImages_t": {
+    "message": "Hiện ảnh trong bài"
+  },
+  "o_readerImages_d": {
+    "message": "tắt để đọc nhanh và nhẹ hơn"
+  },
+  "o_zoomBtn_t": {
+    "message": "Nút kính lúp trên thanh media"
+  },
+  "o_zoomBtn_d": {
+    "message": "mở ảnh trong cửa sổ xem để phóng to và tải"
+  },
+  "o_viewerStart_t": {
+    "message": "Mức phóng khi mở"
+  },
+  "o_vs_fit": {
+    "message": "Vừa khung"
+  },
+  "o_vs_actual": {
+    "message": "Kích thước thật (100%)"
+  },
+  "o_viewerStep_t": {
+    "message": "Bước phóng/thu khi bấm nút hoặc phím"
+  },
+  "o_viewerBg_t": {
+    "message": "Nền xem ảnh"
+  },
+  "o_vb_theme": {
+    "message": "Theo giao diện"
+  },
+  "o_vb_black": {
+    "message": "Đen"
+  },
+  "o_vb_checker": {
+    "message": "Ô caro (cho ảnh trong suốt)"
+  },
+  "o_viewerStatus_t": {
+    "message": "Thanh trạng thái thông tin ảnh"
+  },
+  "o_viewerStatus_d": {
+    "message": "nguồn, kích thước, độ phân giải, hệ màu, dung lượng"
+  },
+  "o_h3_block_4": {
+    "message": "Tự phát media"
+  },
+  "o_h3_block_5": {
+    "message": "Không làm phiền"
+  },
+  "o_autoplay_t": {
+    "message": "Chặn video tự phát"
+  },
+  "o_autoplay_d": {
+    "message": "ngăn trang tự phát video và âm thanh khi bạn chưa bấm phát; mức cao nhất còn chặn sau khi chuyển trang kiểu SPA (như YouTube) và khi nội dung tự chuyển tiếp"
+  },
+  "o_ap_off": {
+    "message": "Tắt"
+  },
+  "o_ap_load": {
+    "message": "Khi tải trang"
+  },
+  "o_ap_all": {
+    "message": "Khi tải trang và khi đổi URL"
+  },
+  "o_permNotif_t": {
+    "message": "Chặn xin quyền thông báo"
+  },
+  "o_permGeo_t": {
+    "message": "Chặn xin quyền vị trí"
+  },
+  "o_permMedia_t": {
+    "message": "Chặn xin quyền camera và micro"
+  },
+  "o_permMedia_d": {
+    "message": "tắt mặc định vì các trang họp/gọi video cần dùng"
+  },
+  "o_permGesture_t": {
+    "message": "Vẫn cho phép khi do bạn bấm"
+  },
+  "o_permGesture_d": {
+    "message": "chỉ chặn khi trang tự hỏi lúc vừa mở, không chặn khi bạn bấm một nút để dùng tính năng đó"
+  },
+  "grp_annoy": {
+    "message": "Tự phát & xin quyền"
+  },
+  "grp_gstatic": {
+    "message": "gstatic"
+  },
+  "o_autoplayMuted_t": {
+    "message": "Bỏ qua chặn video không tiếng"
+  },
+  "o_autoplayMuted_d": {
+    "message": "video và âm thanh đã tắt tiếng vẫn được tự phát"
+  },
+  "menuDev": {
+    "message": "Công cụ nhà phát triển"
+  },
+  "cmdDev": {
+    "message": "Bật/tắt công cụ nhà phát triển Onipat"
+  },
+  "o_h3_tools_3": {
+    "message": "Công cụ nhà phát triển"
+  },
+  "o_devMenu_t": {
+    "message": "Mục trong menu chuột phải"
+  },
+  "o_devMenu_d": {
+    "message": "phím tắt Alt+Shift+D luôn dùng được; đổi phím trong cài đặt phím tắt của trình duyệt"
+  },
+  "o_devColor_t": {
+    "message": "Định dạng màu"
+  },
+  "o_devCenter_t": {
+    "message": "Hiện đường tâm khi chọn phần tử"
+  },
+  "o_devPanel_t": {
+    "message": "Vị trí bảng điều khiển"
+  },
+  "o_dp_right": {
+    "message": "Bên phải"
+  },
+  "o_dp_left": {
+    "message": "Bên trái"
+  },
+  "o_devCapture_t": {
+    "message": "Ghi console và request từ lúc tải trang"
+  },
+  "o_devCapture_d": {
+    "message": "bật thì log và request fetch/XHR được ghi từ đầu để xem ở tab Console và Mạng; có thể làm vị trí nguồn của log trong DevTools gốc hiện là tệp của Onipat"
   }
 }

@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+  --bg: #16181d;
+  --fg: #e6e6e6;
+  --bg2: #12141a;
+  --bg3: #1b1e25;
+  --card: #1f2229;
+  --bd: #262a33;
+  --inp: #2a2e37;
+  --bd2: #3a3f4b;
+  --mut: #aab0bd;
+  --mut2: #8b92a0;
+  --acbg: #2c2314;
+  --acbg2: #3a2e1a;
+  --ac: #ffb347;
+  --hov: #1c2029;
+  --link: #7aa7ff;
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f4f6;
+  --fg: #1d2026;
+  --bg2: #e9ebef;
+  --bg3: #ffffff;
+  --card: #ffffff;
+  --bd: #dde0e6;
+  --inp: #eef0f3;
+  --bd2: #c9ced7;
+  --mut: #5b6370;
+  --mut2: #6b7280;
+  --acbg: #fff0d9;
+  --acbg2: #ffe0b0;
+  --ac: #b45f00;
+  --hov: #e8eaee;
+  --link: #1a5fd0;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #ff9f1c transparent;
+}

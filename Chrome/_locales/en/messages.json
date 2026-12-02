@@ -381,9 +381,6 @@
   "o_h3_general_1": {
     "message": "Extension"
   },
-  "o_h3_general_2": {
-    "message": "Exclusions"
-  },
   "o_h3_block_1": {
     "message": "Ads and trackers"
   },
@@ -465,12 +462,6 @@
   "o_on_t": {
     "message": "Enable extension"
   },
-  "o_exclude_t": {
-    "message": "Excluded sites"
-  },
-  "o_exclude_d": {
-    "message": "no feature applies to these domains; one domain per line"
-  },
   "o_blockAds_t": {
     "message": "Block ads"
   },
@@ -490,7 +481,7 @@
     "message": "AakList filter for adblock"
   },
   "o_aak_d": {
-    "message": "subscribe in uBlock Origin/AdGuard/ABP to complement network blocking"
+    "message": "copy the link, then paste it into the custom filter box of uBlock Origin/AdGuard/ABP to add network-level blocking"
   },
   "o_stubTrackers_t": {
     "message": "Replace trackers/pixels with light stubs"
@@ -514,31 +505,13 @@
     "message": "Block gstatic by context"
   },
   "o_blockGstatic_d": {
-    "message": "blocks gstatic on every site (including YouTube) except the sites allowed below"
-  },
-  "o_gstaticCtx_t": {
-    "message": "Sites allowed to use gstatic freely"
-  },
-  "o_gstaticCtx_d": {
-    "message": "one domain per line; google.com is always allowed"
-  },
-  "o_gstaticKeep_t": {
-    "message": "gstatic paths always allowed"
-  },
-  "o_gstaticKeep_d": {
-    "message": "one string per entry, separated by spaces (recaptcha, youtube...)"
+    "message": "blocks gstatic on every site (including YouTube) except sites excluded from the gstatic group under Exclusions; Gemini and reCAPTCHA always pass"
   },
   "o_blockFonts_t": {
     "message": "Block web font loading (except icon fonts)"
   },
   "o_blockFonts_d": {
     "message": "uses system fonts to reduce RAM/CPU; document sites are skipped automatically (Google Docs, Microsoft 365, Canva, Figma, Notion...)"
-  },
-  "o_fontKeep_t": {
-    "message": "Sites that always load fonts (added to the built-in list)"
-  },
-  "o_fontKeep_d": {
-    "message": "one domain per line; these sites always load fonts"
   },
   "o_tidy_t": {
     "message": "Remove redundant tags in the page"
@@ -588,23 +561,11 @@
   "o_unKeys_d": {
     "message": "Ctrl+C/X/A/U/S/P, F12, Ctrl+Shift+I/J/C; not applied while typing in input fields"
   },
-  "o_unOnly_t": {
-    "message": "Apply only to these sites"
-  },
-  "o_unOnly_d": {
-    "message": "empty = all sites (except the exclusion list); one domain per line"
-  },
   "o_referer_t": {
     "message": "Block Referer"
   },
   "o_referer_d": {
     "message": "\"Smart\": not sent across sites, resources get the origin only; document.referrer is hidden too"
-  },
-  "o_referKeep_t": {
-    "message": "Domains that keep Referer"
-  },
-  "o_referKeep_d": {
-    "message": "sites with anti-hotlink/embed checks that need Referer (e.g. youtube.com, pximg.net)"
   },
   "o_webrtc_t": {
     "message": "WebRTC IP leak protection"
@@ -756,15 +717,6 @@
   "o_dsJobs_d": {
     "message": "discards in batches to avoid lag"
   },
-  "o_dsOnly_t": {
-    "message": "Only discard the following domains"
-  },
-  "o_dsOnlyList_t": {
-    "message": "Domain list"
-  },
-  "o_dsOnlyList_d": {
-    "message": "one domain per line (subdomains included), or a regex like /pattern/ matched against the URL"
-  },
   "o_dsPinned_t": {
     "message": "Also discard pinned tabs"
   },
@@ -809,12 +761,6 @@
   },
   "o_dsKeepOffline_t": {
     "message": "Do not discard when offline"
-  },
-  "o_dsExcept_t": {
-    "message": "Tabs matching these domains/regex are never discarded"
-  },
-  "o_dsExcept_d": {
-    "message": "one domain per line, or a regex like /pattern/ matched against the URL"
   },
   "o_dsNow_t": {
     "message": "Discard these hostnames immediately when the tab becomes inactive"
@@ -1014,23 +960,8 @@
   "o_opt_webrtc_kill": {
     "message": "Disable entirely"
   },
-  "o_btn_aak": {
-    "message": "Subscribe to AakList filter"
-  },
   "o_ph_q": {
     "message": "Search settings..."
-  },
-  "o_ph_exclude": {
-    "message": "e.g. example.com"
-  },
-  "o_ph_unOnly": {
-    "message": "e.g. example.com"
-  },
-  "o_ph_dsOnlyList": {
-    "message": "e.g. facebook.com"
-  },
-  "o_ph_dsExcept": {
-    "message": "e.g. mail.google.com"
   },
   "o_tab_about": {
     "message": "About"
@@ -1241,5 +1172,426 @@
   },
   "o_searchNewTab_d": {
     "message": "on Google and Bing, links that leave the search tool always open in a new tab; links inside the same tool (next page, Images tab...) stay in the tab"
+  },
+  "o_h3_preset": {
+    "message": "Quick presets"
+  },
+  "o_preset_t": {
+    "message": "Preset"
+  },
+  "o_preset_d": {
+    "message": "quickly apply a ready-made set of options; site list, language and download folder stay as they are"
+  },
+  "o_preset_light": {
+    "message": "Light & safe"
+  },
+  "o_preset_balanced": {
+    "message": "Balanced (default)"
+  },
+  "o_preset_max": {
+    "message": "Max savings"
+  },
+  "o_preset_confirm": {
+    "message": "Apply this preset? Feature options will change."
+  },
+  "o_h3_rules": {
+    "message": "Exclusions"
+  },
+  "o_rules_t": {
+    "message": "Excluded sites"
+  },
+  "o_rules_d": {
+    "message": "add a site, then pick the features that should not apply to it, or exclude it entirely"
+  },
+  "o_rules_ph": {
+    "message": "e.g. example.com"
+  },
+  "o_rules_add": {
+    "message": "Add"
+  },
+  "o_rules_all": {
+    "message": "All"
+  },
+  "o_rules_empty": {
+    "message": "No rules yet."
+  },
+  "grp_media": {
+    "message": "Media bar"
+  },
+  "grp_block": {
+    "message": "Ad blocking"
+  },
+  "grp_fonts": {
+    "message": "Fonts"
+  },
+  "grp_referer": {
+    "message": "Referer"
+  },
+  "grp_privacy": {
+    "message": "Privacy"
+  },
+  "grp_links": {
+    "message": "Links"
+  },
+  "grp_perf": {
+    "message": "Performance"
+  },
+  "grp_copy": {
+    "message": "Unlock right-click"
+  },
+  "grp_yt": {
+    "message": "YouTube"
+  },
+  "grp_tabs": {
+    "message": "Tab discard"
+  },
+  "o_aak_copy": {
+    "message": "Copy filter link"
+  },
+  "aak_copied": {
+    "message": "Filter link copied"
+  },
+  "barZoom": {
+    "message": "View image (zoom)"
+  },
+  "vwView": {
+    "message": "View image"
+  },
+  "vwFit": {
+    "message": "Fit"
+  },
+  "vwZoomIn": {
+    "message": "Zoom in (+)"
+  },
+  "vwZoomOut": {
+    "message": "Zoom out (−)"
+  },
+  "vwActual": {
+    "message": "Actual size (1)"
+  },
+  "vwRotate": {
+    "message": "Rotate (R)"
+  },
+  "vwOpenTab": {
+    "message": "Open in new tab"
+  },
+  "vwErr": {
+    "message": "Could not load image"
+  },
+  "menuExclude": {
+    "message": "Exclude this site"
+  },
+  "menuExAll": {
+    "message": "All features"
+  },
+  "menuReader": {
+    "message": "Reader mode"
+  },
+  "cmdReader": {
+    "message": "Open Onipat reader mode"
+  },
+  "rdTitle": {
+    "message": "Reader mode"
+  },
+  "rdEmpty": {
+    "message": "No article content found on this page"
+  },
+  "rdBlocked": {
+    "message": "This page cannot be read"
+  },
+  "rdTheme": {
+    "message": "Theme"
+  },
+  "rdSize": {
+    "message": "Text size"
+  },
+  "rdFont": {
+    "message": "Font"
+  },
+  "rdOrig": {
+    "message": "Open original page"
+  },
+  "rdThemeLight": {
+    "message": "Light"
+  },
+  "rdThemeSepia": {
+    "message": "Paper"
+  },
+  "rdThemeDim": {
+    "message": "Gray"
+  },
+  "rdThemeDark": {
+    "message": "Dark"
+  },
+  "rdFontSans": {
+    "message": "Sans-serif"
+  },
+  "rdFontSerif": {
+    "message": "Serif"
+  },
+  "rdFontMono": {
+    "message": "Monospace"
+  },
+  "rdFontEasy": {
+    "message": "Easy to read"
+  },
+  "vwFlipH": {
+    "message": "Flip horizontal"
+  },
+  "vwFlipV": {
+    "message": "Flip vertical"
+  },
+  "vwRotL": {
+    "message": "Rotate left"
+  },
+  "vwRotR": {
+    "message": "Rotate right"
+  },
+  "vwSource": {
+    "message": "Source"
+  },
+  "vwCopied": {
+    "message": "Copied"
+  },
+  "vwGray": {
+    "message": "Grayscale"
+  },
+  "vwAlpha": {
+    "message": "transparency"
+  },
+  "vwDelete": {
+    "message": "Delete"
+  },
+  "toastExAdd": {
+    "message": "Excluded $P1$ from: $P2$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toastExDel": {
+    "message": "Removed exclusion of $P1$ from: $P2$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "o_blockOneTap_t": {
+    "message": "Block Google sign-in popup"
+  },
+  "o_blockOneTap_d": {
+    "message": "hides the \"Sign in with Google / Continue as…\" prompt that pops up in the page corner; Google sign-in buttons still work"
+  },
+  "o_h3_look_1": {
+    "message": "Display mode"
+  },
+  "o_look_mode_t": {
+    "message": "Light or dark"
+  },
+  "o_look_mode_d": {
+    "message": "applies to settings, scanner and image viewer"
+  },
+  "o_theme_light": {
+    "message": "Light"
+  },
+  "o_theme_dark": {
+    "message": "Dark"
+  },
+  "o_h3_look_2": {
+    "message": "Extension icon"
+  },
+  "o_icon_t": {
+    "message": "Icon style"
+  },
+  "o_icon_d": {
+    "message": "shown in the browser toolbar"
+  },
+  "o_icon_default": {
+    "message": "Default"
+  },
+  "o_icon_mono": {
+    "message": "Mono"
+  },
+  "o_icon_inverse": {
+    "message": "Inverted"
+  },
+  "o_icon_legacy": {
+    "message": "Legacy"
+  },
+  "o_tab_look": {
+    "message": "Appearance & personalization"
+  },
+  "o_tab_tools": {
+    "message": "Utilities"
+  },
+  "o_h3_tools_1": {
+    "message": "Reader mode"
+  },
+  "o_h3_tools_2": {
+    "message": "Image viewer"
+  },
+  "o_readerMenu_t": {
+    "message": "Reader mode in the right-click menu"
+  },
+  "o_readerMenu_d": {
+    "message": "the Alt+R shortcut still works; change it in the browser's shortcut settings"
+  },
+  "o_readerTheme_t": {
+    "message": "Default theme"
+  },
+  "o_readerFont_t": {
+    "message": "Default font"
+  },
+  "o_readerSize_t": {
+    "message": "Default text size"
+  },
+  "o_readerWidth_t": {
+    "message": "Text column width"
+  },
+  "o_w_narrow": {
+    "message": "Narrow"
+  },
+  "o_w_medium": {
+    "message": "Medium"
+  },
+  "o_w_wide": {
+    "message": "Wide"
+  },
+  "o_readerImages_t": {
+    "message": "Show images in articles"
+  },
+  "o_readerImages_d": {
+    "message": "turn off for faster, lighter reading"
+  },
+  "o_zoomBtn_t": {
+    "message": "Magnifier button on the media bar"
+  },
+  "o_zoomBtn_d": {
+    "message": "opens the image in the viewer to zoom and save"
+  },
+  "o_viewerStart_t": {
+    "message": "Zoom when opened"
+  },
+  "o_vs_fit": {
+    "message": "Fit to window"
+  },
+  "o_vs_actual": {
+    "message": "Actual size (100%)"
+  },
+  "o_viewerStep_t": {
+    "message": "Zoom step for buttons and keys"
+  },
+  "o_viewerBg_t": {
+    "message": "Viewer background"
+  },
+  "o_vb_theme": {
+    "message": "Follow theme"
+  },
+  "o_vb_black": {
+    "message": "Black"
+  },
+  "o_vb_checker": {
+    "message": "Checkerboard (for transparent images)"
+  },
+  "o_viewerStatus_t": {
+    "message": "Image info status bar"
+  },
+  "o_viewerStatus_d": {
+    "message": "source, size, resolution, color mode, file size"
+  },
+  "o_h3_block_4": {
+    "message": "Autoplay"
+  },
+  "o_h3_block_5": {
+    "message": "Do not disturb"
+  },
+  "o_autoplay_t": {
+    "message": "Block autoplaying video"
+  },
+  "o_autoplay_d": {
+    "message": "prevents pages from playing video and audio before you press play; the highest level also blocks playback after SPA-style page changes (like YouTube) and when content auto-advances"
+  },
+  "o_ap_off": {
+    "message": "Off"
+  },
+  "o_ap_load": {
+    "message": "On page load"
+  },
+  "o_ap_all": {
+    "message": "On page load and URL change"
+  },
+  "o_permNotif_t": {
+    "message": "Block notification requests"
+  },
+  "o_permGeo_t": {
+    "message": "Block location requests"
+  },
+  "o_permMedia_t": {
+    "message": "Block camera and microphone requests"
+  },
+  "o_permMedia_d": {
+    "message": "off by default since meeting and video-call sites need it"
+  },
+  "o_permGesture_t": {
+    "message": "Still allow when you click"
+  },
+  "o_permGesture_d": {
+    "message": "only blocks pages that ask on their own, not when you click a button to use the feature"
+  },
+  "grp_annoy": {
+    "message": "Autoplay & permissions"
+  },
+  "grp_gstatic": {
+    "message": "gstatic"
+  },
+  "o_autoplayMuted_t": {
+    "message": "Skip blocking muted video"
+  },
+  "o_autoplayMuted_d": {
+    "message": "muted video and audio can still autoplay"
+  },
+  "menuDev": {
+    "message": "Developer tools"
+  },
+  "cmdDev": {
+    "message": "Toggle Onipat developer tools"
+  },
+  "o_h3_tools_3": {
+    "message": "Developer tools"
+  },
+  "o_devMenu_t": {
+    "message": "Right-click menu item"
+  },
+  "o_devMenu_d": {
+    "message": "the Alt+Shift+D shortcut always works; change it in the browser's shortcut settings"
+  },
+  "o_devColor_t": {
+    "message": "Color format"
+  },
+  "o_devCenter_t": {
+    "message": "Show center lines when picking an element"
+  },
+  "o_devPanel_t": {
+    "message": "Panel position"
+  },
+  "o_dp_right": {
+    "message": "Right"
+  },
+  "o_dp_left": {
+    "message": "Left"
+  },
+  "o_devCapture_t": {
+    "message": "Record console and requests from page load"
+  },
+  "o_devCapture_d": {
+    "message": "records logs and fetch/XHR requests from the start for the Console and Network tabs; may make a log's source location show as an Onipat file in the browser's own DevTools"
   }
 }

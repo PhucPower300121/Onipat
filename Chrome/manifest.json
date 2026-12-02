@@ -60,7 +60,9 @@
         "clean.js",
         "content.js",
         "media.js",
-        "page.js"
+        "page.js",
+        "readex.js",
+        "devtool.js"
       ],
       "run_at": "document_start",
       "all_frames": true
@@ -107,6 +109,18 @@
         "default": "Alt+F"
       },
       "description": "__MSG_cmdScan__"
+    },
+    "open-reader": {
+      "suggested_key": {
+        "default": "Alt+R"
+      },
+      "description": "__MSG_cmdReader__"
+    },
+    "toggle-devtool": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "__MSG_cmdDev__"
     }
   }
 }

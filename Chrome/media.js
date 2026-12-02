@@ -5,9 +5,9 @@
   const T = (k, ...a) => WO_T(k, ...a) || k;
   let cfg = Object.assign({}, WO_DEFAULTS);
   const host = location.hostname;
-  const load = () => api.storage.local.get(null).then(s => { cfg = Object.assign({}, WO_DEFAULTS, s); });
+  const load = () => api.storage.local.get(null).then(s => { cfg = WO_eff(Object.assign({}, WO_DEFAULTS, s), host); });
   load(); api.storage.onChanged.addListener(load);
-  const on = () => cfg.on && cfg.mediaBar && !WO_hostIn(host, cfg.exclude);
+  const on = () => cfg.on && cfg.mediaBar;
   const abs = u => { try { return u ? new URL(u, location.href).href : ''; } catch (_) { return ''; } };
   const IMG_RE = /\.(jpe?g|png|webp|gif|avif|bmp|svg)(\?|#|$)/i;
   const VID_RE = /\.(mp4|webm|m3u8|mov|m4v|mkv)(\?|#|$)/i;
@@ -84,7 +84,8 @@
     loop: 'M17 2l4 4-4 4M3 11V9a3 3 0 013-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 01-3 3H3',
     x: 'M6 6l12 12M18 6L6 18',
     reset: 'M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8M3 3v5h5',
-    shot: 'M4 7h3l2-3h6l2 3h3v12H4zM12 17a4 4 0 100-8 4 4 0 000 8z'
+    shot: 'M4 7h3l2-3h6l2 3h3v12H4zM12 17a4 4 0 100-8 4 4 0 000 8z',
+    zoom: 'M11 4a7 7 0 100 14 7 7 0 000-14zM21 21l-5-5M11 8v6M8 11h6'
   };
   const CSS = '.bar{position:fixed;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(22,24,29,.93);box-shadow:0 2px 10px rgba(0,0,0,.45);pointer-events:auto;user-select:none}' +
     '[hidden]{display:none!important}' +
@@ -372,6 +373,7 @@
     const urlOf = () => k === 'image' ? (m.url || imgUrl(el)) : k === 'video' ? videoUrl(el) : k === 'audio' ? (el ? audioUrl(el) : '') : k === 'model' ? (el.tagName === 'MODEL-VIEWER' ? abs(el.getAttribute('src')) : '') : '';
     if (k === 'video' || k === 'audio') add('dl', T('barDownload'), b => openMenu(b, menu => fillDl(menu, m)), null, 'pri');
     else add('dl', T('barDownload'), () => download(urlOf(), k, m), null, 'pri');
+    if (k === 'image' && cfg.zoomBtn !== false) add('zoom', T('barZoom'), () => { const u0 = urlOf(); if (!u0) return say(T('noSourceLink'), 3500); api.runtime.sendMessage({ type: 'openViewer', url: u0, referer: location.href, title: el && el.alt || document.title }); });
     if (k === 'video' || k === 'audio') {
       add('speed', T('barSpeed'), b => openMenu(b, menu => fillSpeed(menu, m, b)), getRate(m) + '×');
       add('vol', T('barVolume'), b => openMenu(b, menu => fillVol(menu, m)));
@@ -475,7 +477,7 @@
     let lastIn = Date.now(), dlg = null, dlgAt = 0;
     for (const ev of ['mousedown', 'keydown', 'touchstart', 'wheel', 'mousemove'])
       addEventListener(ev, e => { if (e.isTrusted) lastIn = Date.now(); }, { capture: true, passive: true });
-    const ns = () => cfg.on && cfg.ytNonstop && !WO_hostIn(host, cfg.exclude);
+    const ns = () => cfg.on && cfg.ytNonstop;
     let nsOn = null, playing = false;
     const shown = d => {                                    // hộp thoại phải đang hiển thị thật (YouTube Music luôn giữ sẵn phần tử ẩn trong DOM)
       if (!d.getClientRects().length || d.closest('[aria-hidden="true"]')) return false;

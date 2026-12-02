@@ -381,9 +381,6 @@
   "o_h3_general_1": {
     "message": "拡張機能"
   },
-  "o_h3_general_2": {
-    "message": "除外"
-  },
   "o_h3_block_1": {
     "message": "広告とトラッカー"
   },
@@ -465,12 +462,6 @@
   "o_on_t": {
     "message": "拡張機能を有効にする"
   },
-  "o_exclude_t": {
-    "message": "除外サイト"
-  },
-  "o_exclude_d": {
-    "message": "これらのドメインではすべての機能が無効になります。1 行に 1 ドメイン"
-  },
   "o_blockAds_t": {
     "message": "広告をブロック"
   },
@@ -490,7 +481,7 @@
     "message": "adblock 用 AakList フィルター"
   },
   "o_aak_d": {
-    "message": "uBlock Origin/AdGuard/ABP に登録すると、ネットワークレベルのブロックを補完できます"
+    "message": "リンクをコピーして、uBlock Origin/AdGuard/ABP のカスタムフィルター欄に貼り付けるとネットワークブロックを補強できます"
   },
   "o_stubTrackers_t": {
     "message": "トラッカー/ピクセルを軽量スタブに置き換え"
@@ -514,31 +505,13 @@
     "message": "文脈に応じて gstatic をブロック"
   },
   "o_blockGstatic_d": {
-    "message": "YouTube を含むすべてのサイトで gstatic をブロックします。下で許可したサイトは除きます"
-  },
-  "o_gstaticCtx_t": {
-    "message": "gstatic を自由に使えるサイト"
-  },
-  "o_gstaticCtx_d": {
-    "message": "1 行に 1 ドメイン。google.com は常に許可されます"
-  },
-  "o_gstaticKeep_t": {
-    "message": "常に許可する gstatic のパス"
-  },
-  "o_gstaticKeep_d": {
-    "message": "1 項目 1 文字列、スペース区切り (recaptcha、youtube など)"
+    "message": "すべてのサイト（YouTube 含む）で gstatic をブロックします。除外設定で gstatic を除外したサイトは対象外で、Gemini と reCAPTCHA は常に許可されます"
   },
   "o_blockFonts_t": {
     "message": "ウェブフォントの読み込みをブロック (アイコンフォントを除く)"
   },
   "o_blockFonts_d": {
     "message": "システムフォントを使って RAM/CPU を節約します。ドキュメント系サイト (Google ドキュメント、Microsoft 365、Canva、Figma、Notion など) は自動で除外されます"
-  },
-  "o_fontKeep_t": {
-    "message": "常にフォントを読み込むサイト"
-  },
-  "o_fontKeep_d": {
-    "message": "1 行に 1 ドメイン。これらのサイトでは常にフォントを読み込みます"
   },
   "o_tidy_t": {
     "message": "ページ内の不要なタグを削除"
@@ -588,23 +561,11 @@
   "o_unKeys_d": {
     "message": "Ctrl+C/X/A/U/S/P、F12、Ctrl+Shift+I/J/C。入力欄での入力中は適用されません"
   },
-  "o_unOnly_t": {
-    "message": "次のサイトにのみ適用"
-  },
-  "o_unOnly_d": {
-    "message": "空欄 = すべてのサイト (除外リストを除く)。1 行に 1 ドメイン"
-  },
   "o_referer_t": {
     "message": "Referer をブロック"
   },
   "o_referer_d": {
     "message": "「スマート」: 別サイトには送信せず、リソースにはオリジンのみ送信します。document.referrer も隠します"
-  },
-  "o_referKeep_t": {
-    "message": "Referer を維持するドメイン"
-  },
-  "o_referKeep_d": {
-    "message": "ホットリンク/埋め込み対策で Referer が必要なサイト (例: youtube.com、pximg.net)"
   },
   "o_webrtc_t": {
     "message": "WebRTC による IP 漏えい対策"
@@ -756,15 +717,6 @@
   "o_dsJobs_d": {
     "message": "負荷を避けるためバッチで破棄します"
   },
-  "o_dsOnly_t": {
-    "message": "次のドメインのみ破棄"
-  },
-  "o_dsOnlyList_t": {
-    "message": "ドメイン一覧"
-  },
-  "o_dsOnlyList_d": {
-    "message": "1 行に 1 ドメイン (サブドメインを含む)、または URL に対する /パターン/ 形式の正規表現"
-  },
   "o_dsPinned_t": {
     "message": "固定タブも破棄する"
   },
@@ -809,12 +761,6 @@
   },
   "o_dsKeepOffline_t": {
     "message": "オフライン時は破棄しない"
-  },
-  "o_dsExcept_t": {
-    "message": "次のドメイン/正規表現に一致するタブは破棄しない"
-  },
-  "o_dsExcept_d": {
-    "message": "1 行に 1 ドメイン、または URL に対する /パターン/ 形式の正規表現"
   },
   "o_dsNow_t": {
     "message": "タブが非アクティブになったらすぐ破棄するホスト名"
@@ -1014,23 +960,8 @@
   "o_opt_webrtc_kill": {
     "message": "完全に無効"
   },
-  "o_btn_aak": {
-    "message": "AakList フィルターを登録"
-  },
   "o_ph_q": {
     "message": "設定を検索..."
-  },
-  "o_ph_exclude": {
-    "message": "例: example.com"
-  },
-  "o_ph_unOnly": {
-    "message": "例: example.com"
-  },
-  "o_ph_dsOnlyList": {
-    "message": "例: facebook.com"
-  },
-  "o_ph_dsExcept": {
-    "message": "例: mail.google.com"
   },
   "o_tab_about": {
     "message": "概要"
@@ -1241,5 +1172,426 @@
   },
   "o_searchNewTab_d": {
     "message": "GoogleとBingで、検索ツール外へのリンクを常に新しいタブで開きます。同じツール内（次のページ、画像タブなど）は同じタブのままです"
+  },
+  "o_h3_preset": {
+    "message": "クイック設定"
+  },
+  "o_preset_t": {
+    "message": "プリセット"
+  },
+  "o_preset_d": {
+    "message": "用意された設定をすぐに適用します。サイト一覧・言語・保存フォルダは変わりません"
+  },
+  "o_preset_light": {
+    "message": "軽量・安全"
+  },
+  "o_preset_balanced": {
+    "message": "バランス（既定）"
+  },
+  "o_preset_max": {
+    "message": "最大節約"
+  },
+  "o_preset_confirm": {
+    "message": "この設定を適用しますか？機能オプションが変更されます。"
+  },
+  "o_h3_rules": {
+    "message": "除外"
+  },
+  "o_rules_t": {
+    "message": "除外するサイト"
+  },
+  "o_rules_d": {
+    "message": "サイトを追加し、そのサイトに適用しない機能を選びます（すべて除外も可）"
+  },
+  "o_rules_ph": {
+    "message": "例: example.com"
+  },
+  "o_rules_add": {
+    "message": "追加"
+  },
+  "o_rules_all": {
+    "message": "すべて"
+  },
+  "o_rules_empty": {
+    "message": "ルールはまだありません。"
+  },
+  "grp_media": {
+    "message": "メディアバー"
+  },
+  "grp_block": {
+    "message": "広告ブロック"
+  },
+  "grp_fonts": {
+    "message": "フォント"
+  },
+  "grp_referer": {
+    "message": "Referer"
+  },
+  "grp_privacy": {
+    "message": "プライバシー"
+  },
+  "grp_links": {
+    "message": "リンク"
+  },
+  "grp_perf": {
+    "message": "パフォーマンス"
+  },
+  "grp_copy": {
+    "message": "右クリック解除"
+  },
+  "grp_yt": {
+    "message": "YouTube"
+  },
+  "grp_tabs": {
+    "message": "タブの破棄"
+  },
+  "o_aak_copy": {
+    "message": "フィルターのリンクをコピー"
+  },
+  "aak_copied": {
+    "message": "フィルターのリンクをコピーしました"
+  },
+  "barZoom": {
+    "message": "画像を表示（拡大縮小）"
+  },
+  "vwView": {
+    "message": "画像を表示"
+  },
+  "vwFit": {
+    "message": "全体表示"
+  },
+  "vwZoomIn": {
+    "message": "拡大 (+)"
+  },
+  "vwZoomOut": {
+    "message": "縮小 (−)"
+  },
+  "vwActual": {
+    "message": "等倍 (1)"
+  },
+  "vwRotate": {
+    "message": "回転 (R)"
+  },
+  "vwOpenTab": {
+    "message": "新しいタブで開く"
+  },
+  "vwErr": {
+    "message": "画像を読み込めません"
+  },
+  "menuExclude": {
+    "message": "このサイトを除外"
+  },
+  "menuExAll": {
+    "message": "すべての機能"
+  },
+  "menuReader": {
+    "message": "リーダーモード"
+  },
+  "cmdReader": {
+    "message": "Onipat リーダーモードを開く"
+  },
+  "rdTitle": {
+    "message": "リーダーモード"
+  },
+  "rdEmpty": {
+    "message": "このページに記事が見つかりません"
+  },
+  "rdBlocked": {
+    "message": "このページは読み取れません"
+  },
+  "rdTheme": {
+    "message": "テーマ"
+  },
+  "rdSize": {
+    "message": "文字サイズ"
+  },
+  "rdFont": {
+    "message": "フォント"
+  },
+  "rdOrig": {
+    "message": "元のページを開く"
+  },
+  "rdThemeLight": {
+    "message": "ライト"
+  },
+  "rdThemeSepia": {
+    "message": "ペーパー"
+  },
+  "rdThemeDim": {
+    "message": "グレー"
+  },
+  "rdThemeDark": {
+    "message": "ダーク"
+  },
+  "rdFontSans": {
+    "message": "ゴシック"
+  },
+  "rdFontSerif": {
+    "message": "明朝"
+  },
+  "rdFontMono": {
+    "message": "等幅"
+  },
+  "rdFontEasy": {
+    "message": "読みやすい"
+  },
+  "vwFlipH": {
+    "message": "左右反転"
+  },
+  "vwFlipV": {
+    "message": "上下反転"
+  },
+  "vwRotL": {
+    "message": "左に回転"
+  },
+  "vwRotR": {
+    "message": "右に回転"
+  },
+  "vwSource": {
+    "message": "ソース"
+  },
+  "vwCopied": {
+    "message": "コピーしました"
+  },
+  "vwGray": {
+    "message": "グレースケール"
+  },
+  "vwAlpha": {
+    "message": "透過"
+  },
+  "vwDelete": {
+    "message": "削除"
+  },
+  "toastExAdd": {
+    "message": "$P1$ を除外しました: $P2$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toastExDel": {
+    "message": "$P1$ の除外を解除しました: $P2$",
+    "placeholders": {
+      "P1": {
+        "content": "$1"
+      },
+      "P2": {
+        "content": "$2"
+      }
+    }
+  },
+  "o_blockOneTap_t": {
+    "message": "Google ログインのポップアップをブロック"
+  },
+  "o_blockOneTap_d": {
+    "message": "ページの隅に自動表示される「Google でログイン / …として続行」を非表示にします（ログインボタンは引き続き使えます）"
+  },
+  "o_h3_look_1": {
+    "message": "表示モード"
+  },
+  "o_look_mode_t": {
+    "message": "ライト / ダーク"
+  },
+  "o_look_mode_d": {
+    "message": "設定・スキャナー・画像ビューアーに適用"
+  },
+  "o_theme_light": {
+    "message": "ライト"
+  },
+  "o_theme_dark": {
+    "message": "ダーク"
+  },
+  "o_h3_look_2": {
+    "message": "拡張機能アイコン"
+  },
+  "o_icon_t": {
+    "message": "アイコンの種類"
+  },
+  "o_icon_d": {
+    "message": "ブラウザのツールバーに表示されます"
+  },
+  "o_icon_default": {
+    "message": "標準"
+  },
+  "o_icon_mono": {
+    "message": "モノクロ"
+  },
+  "o_icon_inverse": {
+    "message": "反転"
+  },
+  "o_icon_legacy": {
+    "message": "レガシー"
+  },
+  "o_tab_look": {
+    "message": "外観とカスタマイズ"
+  },
+  "o_tab_tools": {
+    "message": "ユーティリティ"
+  },
+  "o_h3_tools_1": {
+    "message": "リーダーモード"
+  },
+  "o_h3_tools_2": {
+    "message": "画像ビューアー"
+  },
+  "o_readerMenu_t": {
+    "message": "右クリックメニューにリーダーモードを表示"
+  },
+  "o_readerMenu_d": {
+    "message": "Alt+R ショートカットは引き続き使えます（変更はブラウザのショートカット設定で）"
+  },
+  "o_readerTheme_t": {
+    "message": "既定のテーマ"
+  },
+  "o_readerFont_t": {
+    "message": "既定のフォント"
+  },
+  "o_readerSize_t": {
+    "message": "既定の文字サイズ"
+  },
+  "o_readerWidth_t": {
+    "message": "本文の幅"
+  },
+  "o_w_narrow": {
+    "message": "狭い"
+  },
+  "o_w_medium": {
+    "message": "標準"
+  },
+  "o_w_wide": {
+    "message": "広い"
+  },
+  "o_readerImages_t": {
+    "message": "記事内の画像を表示"
+  },
+  "o_readerImages_d": {
+    "message": "オフにすると軽く速く読めます"
+  },
+  "o_zoomBtn_t": {
+    "message": "メディアバーの拡大鏡ボタン"
+  },
+  "o_zoomBtn_d": {
+    "message": "画像をビューアーで開いて拡大・保存できます"
+  },
+  "o_viewerStart_t": {
+    "message": "開いたときの倍率"
+  },
+  "o_vs_fit": {
+    "message": "ウィンドウに合わせる"
+  },
+  "o_vs_actual": {
+    "message": "実寸 (100%)"
+  },
+  "o_viewerStep_t": {
+    "message": "ボタン・キーでの拡大率"
+  },
+  "o_viewerBg_t": {
+    "message": "ビューアーの背景"
+  },
+  "o_vb_theme": {
+    "message": "テーマに合わせる"
+  },
+  "o_vb_black": {
+    "message": "黒"
+  },
+  "o_vb_checker": {
+    "message": "市松模様（透過画像向け）"
+  },
+  "o_viewerStatus_t": {
+    "message": "画像情報のステータスバー"
+  },
+  "o_viewerStatus_d": {
+    "message": "ソース、サイズ、解像度、色モード、容量"
+  },
+  "o_h3_block_4": {
+    "message": "自動再生"
+  },
+  "o_h3_block_5": {
+    "message": "通知の抑制"
+  },
+  "o_autoplay_t": {
+    "message": "動画の自動再生をブロック"
+  },
+  "o_autoplay_d": {
+    "message": "再生ボタンを押す前の動画・音声の自動再生を防ぎます。最高レベルでは SPA 形式のページ遷移後（YouTube など）や次のコンテンツへの自動切替もブロックします"
+  },
+  "o_ap_off": {
+    "message": "オフ"
+  },
+  "o_ap_load": {
+    "message": "ページ読み込み時"
+  },
+  "o_ap_all": {
+    "message": "読み込み時と URL 変更時"
+  },
+  "o_permNotif_t": {
+    "message": "通知の許可要求をブロック"
+  },
+  "o_permGeo_t": {
+    "message": "位置情報の許可要求をブロック"
+  },
+  "o_permMedia_t": {
+    "message": "カメラ・マイクの許可要求をブロック"
+  },
+  "o_permMedia_d": {
+    "message": "会議・ビデオ通話サイトで必要なため既定はオフ"
+  },
+  "o_permGesture_t": {
+    "message": "クリック時は許可"
+  },
+  "o_permGesture_d": {
+    "message": "ページが自動で要求した場合のみブロックし、ボタン操作による要求は許可"
+  },
+  "grp_annoy": {
+    "message": "自動再生と権限要求"
+  },
+  "grp_gstatic": {
+    "message": "gstatic"
+  },
+  "o_autoplayMuted_t": {
+    "message": "ミュート動画はブロックしない"
+  },
+  "o_autoplayMuted_d": {
+    "message": "ミュート状態の動画・音声は自動再生を許可します"
+  },
+  "menuDev": {
+    "message": "開発ツール"
+  },
+  "cmdDev": {
+    "message": "Onipat 開発ツールの切替"
+  },
+  "o_h3_tools_3": {
+    "message": "開発ツール"
+  },
+  "o_devMenu_t": {
+    "message": "右クリックメニューに表示"
+  },
+  "o_devMenu_d": {
+    "message": "Alt+Shift+D は常に使えます（変更はブラウザのショートカット設定で）"
+  },
+  "o_devColor_t": {
+    "message": "色の形式"
+  },
+  "o_devCenter_t": {
+    "message": "要素選択時に中心線を表示"
+  },
+  "o_devPanel_t": {
+    "message": "パネルの位置"
+  },
+  "o_dp_right": {
+    "message": "右"
+  },
+  "o_dp_left": {
+    "message": "左"
+  },
+  "o_devCapture_t": {
+    "message": "ページ読み込み時からコンソールとリクエストを記録"
+  },
+  "o_devCapture_d": {
+    "message": "最初からログと fetch/XHR を記録してコンソール・ネットワークタブで確認できます。ブラウザ標準の DevTools ではログの発生元が Onipat のファイルとして表示される場合があります"
   }
 }
